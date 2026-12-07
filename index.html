@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sylv Solutions | Inventário florestal na prática</title>
+<meta name="description" content="Conteúdo, planilhas e ferramentas para inventário florestal, do campo ao relatório. Sylv Solutions.">
+<meta property="og:title" content="Sylv Solutions">
+<meta property="og:description" content="Inventário florestal na prática: vídeos, planilha e curso, do campo ao relatório.">
+<meta property="og:image" content="assets/planilha-como-funciona.jpg">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#112213;--card:#142c1a;--brand:#1B4332;--green:#4CAF50;--light:#E8F5E9;--amber:#FFC107;--grey:#96AF98}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;background:var(--bg);color:var(--light);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(17,34,19,.92);backdrop-filter:blur(8px);border-bottom:1px solid #1d3a24}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px}
+.brand img{height:34px}
+nav{display:flex;gap:26px;font-size:15px}
+nav a{color:var(--grey);transition:.2s}nav a:hover{color:#fff}
+.hero{padding:96px 0 72px;text-align:center;background:radial-gradient(ellipse at top,#1B4332 0%,var(--bg) 65%)}
+.hero h1{font-size:clamp(32px,6vw,56px);line-height:1.15;font-weight:700;max-width:760px;margin:0 auto 18px}
+.hero h1 span{color:var(--green)}
+.hero p{max-width:600px;margin:0 auto 34px;color:var(--grey);font-size:18px}
+.btn{display:inline-block;background:var(--green);color:#fff;font-weight:600;padding:14px 30px;border-radius:40px;transition:.2s}
+.btn:hover{transform:translateY(-2px);background:#43a047}
+.btn.ghost{background:transparent;border:2px solid var(--green);margin-left:10px}
+section{padding:72px 0}
+h2{font-size:32px;margin-bottom:8px}
+.sub{color:var(--grey);margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
+.card{background:var(--card);border:1px solid #1d3a24;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;display:block}
+.card .body{padding:20px 22px 24px}
+.tag{display:inline-block;font-size:12px;font-weight:600;background:var(--brand);color:var(--green);padding:3px 12px;border-radius:20px;margin-bottom:10px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--grey);font-size:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+.box{background:var(--card);border:1px solid #1d3a24;border-radius:20px;padding:34px}
+.box h3{font-size:22px;margin-bottom:10px}
+.box p{color:var(--grey);margin-bottom:16px}
+.box ul{list-style:none;margin-bottom:22px}
+.box li{padding:6px 0 6px 26px;position:relative;font-size:15px}
+.box li:before{content:"";position:absolute;left:0;top:14px;width:12px;height:12px;border-radius:50%;background:var(--green)}
+.soon{display:inline-block;font-size:13px;font-weight:600;color:#1a1a1a;background:var(--amber);padding:4px 14px;border-radius:20px}
+.alt{background:#0e1c10}
+footer{padding:44px 0;text-align:center;color:var(--grey);font-size:14px;border-top:1px solid #1d3a24}
+footer img{height:40px;margin-bottom:14px}
+@media(max-width:640px){nav{gap:16px;font-size:13px}.brand span{display:none}.btn.ghost{margin:12px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a href="#" class="brand"><img src="assets/logo.png" alt="Sylv Solutions"><span>Sylv Solutions</span></a>
+  <nav><a href="#videos">Vídeos</a><a href="#planilha">Planilha</a><a href="#curso">Curso</a><a href="#contato">Contato</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>Inventário florestal <span>do campo ao relatório</span></h1>
+  <p>Conteúdo técnico, planilhas e ferramentas para quem faz inventário florestal e precisa de método, não de retrabalho.</p>
+  <a class="btn" href="#videos">Ver vídeos</a><a class="btn ghost" href="https://www.instagram.com/sylv_solutions/" target="_blank" rel="noopener">Seguir no Instagram</a>
+</div></div>
+
+<section id="videos"><div class="wrap">
+  <h2>Vídeos</h2>
+  <p class="sub">Explicações curtas sobre inventário florestal.</p>
+  <div class="grid">
+    <div class="card"><video controls preload="none" playsinline poster="assets/inventario-parte1.jpg" src="reels/inventario-parte1.mp4"></video>
+      <div class="body"><span class="tag">Níveis de inclusão</span><h3>Quais árvores medir? Parte 1</h3><p>Parcela de 10 × 50 m, DAP a 1,30 m do chão e os níveis S3 e S2.</p></div></div>
+    <div class="card"><video controls preload="none" playsinline poster="assets/inventario-parte2.jpg" src="reels/inventario-parte2.mp4"></video>
+      <div class="body"><span class="tag">Níveis de inclusão</span><h3>Quais árvores medir? Parte 2</h3><p>As subparcelas menores e os níveis S1, R3, R2 e R1.</p></div></div>
+    <div class="card"><video controls preload="none" playsinline poster="assets/planilha-como-funciona.jpg" src="reels/planilha-como-funciona.mp4"></video>
+      <div class="body"><span class="tag">Planilha</span><h3>Como a planilha funciona</h3><p>Painel de controle, dados de campo, checagem, resultados e erro amostral. Dados fictícios.</p></div></div>
+  </div>
+</div></section>
+
+<section id="planilha" class="alt"><div class="wrap">
+  <div class="two">
+    <div class="box" id="planilha-box">
+      <span class="soon">Em breve</span>
+      <h3 style="margin-top:14px">Planilha de inventário florestal</h3>
+      <p>Uma planilha que processa os dados de campo e atualiza os resultados sozinha.</p>
+      <ul><li>Perfis SEMAS e ICMBio com níveis de inclusão</li><li>Checagem automática dos dados digitados</li><li>Florística, fitossociologia, diversidade e volume</li><li>Espécies ameaçadas cruzadas com listas oficiais</li><li>Erro amostral e número de parcelas necessárias</li></ul>
+      <a class="btn" href="https://www.instagram.com/sylv_solutions/" target="_blank" rel="noopener">Avisar quando sair</a>
+    </div>
+    <div class="box" id="curso">
+      <span class="soon">Em breve</span>
+      <h3 style="margin-top:14px">Curso de inventário florestal</h3>
+      <p>Do processamento dos dados de campo até a produção do relatório.</p>
+      <ul><li>Dados de campo e organização das parcelas</li><li>Processamento e análise dos resultados</li><li>Produção do relatório do inventário</li></ul>
+      <a class="btn" href="https://www.instagram.com/sylv_solutions/" target="_blank" rel="noopener">Acompanhar novidades</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="contato"><div class="wrap" style="text-align:center">
+  <h2>Contato</h2>
+  <p class="sub">Dúvidas e novidades chegam primeiro pelo Instagram.</p>
+  <a class="btn" href="https://www.instagram.com/sylv_solutions/" target="_blank" rel="noopener">@sylv_solutions</a>
+</div></section>
+
+<footer><div class="wrap"><img src="assets/logo.png" alt=""><br>Sylv Solutions · Engenharia florestal</div></footer>
+</body>
+</html>
