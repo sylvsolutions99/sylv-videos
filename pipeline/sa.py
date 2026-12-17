@@ -34,15 +34,40 @@ def fp(i,j): return X0+j*PX+PX/2,Y0+i*PX+PX/2
 rs=np.random.default_rng(3)
 sel=perm[:200]
 def tit(L,txt,y=330,fs=54,col=AMBc): L.text((540,y),txt,fs,col,stroke=4)
-def S1(L,t):
+
+WINE=(150,25,55,255); GLS=(220,235,230,90)
+def S0(L,t,t0=0.0):
+    tit(L,"Qualidade do vinho",330,56,AMBc)
+    pb=P(t,t0+0.1,0.6)
+    # garrafa
+    bx,by=330,1000
+    L.rrect((bx-95,by-300,bx+95,by+260),40,(20,70,40,255),(130,200,140,255),5)
+    L.rrect((bx-38,by-470,bx+38,by-290),16,(20,70,40,255),(130,200,140,255),5)
+    L.rrect((bx-45,by-490,bx+45,by-455),8,(200,170,60,255))
+    L.rrect((bx-70,by-60,bx+70,by+120),12,(235,225,200,255)); L.text((bx,by+30),"TINTO",34,(90,30,40,255))
+    # taca
+    gx,gy=760,1000
+    fill=min(1.0,max(0,(t-t0-0.6)/1.6))
+    L.poly([(gx-130,gy-200),(gx+130,gy-200),(gx+90,gy+10),(gx,gy+60),(gx-90,gy+10)],GLS,(220,235,230,255),5)
+    if fill>0:
+        h=210*fill*0.55
+        L.poly([(gx-88-0*h,gy+10-h),(gx+88,gy+10-h),(gx+80,gy+10),(gx,gy+55),(gx-80,gy+10)],WINE)
+    L.line([(gx,gy+60),(gx,gy+270)],(220,235,230,255),9); L.line([(gx-90,gy+275),(gx+90,gy+275)],(220,235,230,255),12)
+    if 0<fill<1: L.line([(bx+80,by-480),(gx-40,gy-210)],WINE,10)
+    if t>t0+1.9:
+        p=P(t,t0+1.9); pill(L,gx,1390,"um gole basta",46*max(.4,min(1.1,p)),(60,40,0,240),AMBc,AMBc)
+    if t>t0+3.1:
+        p=P(t,t0+3.1); pill(L,bx,1390,"garrafa toda",40*max(.4,min(1.1,p)),(70,20,15,240),(235,72,62,255),WH); xmark(L,bx,1250,40)
+def S1(L,t,t0=0.0):
+    t=t-t0
     u=E(t,0.1,0.9); L.sprite(FOR,540,960,1.0,u)
     tit(L,"10.000 árvores",330,70,WH)
-    if t>1.6:
-        n=int(200*min(1,(t-1.6)/2.4))
+    if t>3.0:
+        n=int(200*min(1,(t-3.0)/2.4))
         for k in sel[:n]:
             i,j=divmod(int(k),N); x,y=fp(i,j); L.circ(x,y,8,AMBc,(255,255,255,255),2)
         pill(L,540,1370,"só 200 medidas",44,(60,40,0,240),AMBc,AMBc)
-    if t>4.2: p=P(t,4.2); pill(L,540,1448,"erro menor que 10%",40*max(0.4,min(1.1,p)),(14,40,22,240),LN,WH)
+    if t>5.4: p=P(t,5.4); pill(L,540,1448,"erro menor que 10%",40*max(0.4,min(1.1,p)),(14,40,22,240),LN,WH)
 def S2(L,t,t0=6.2):
     L.sprite(FOR,540,960,1.0,0.35)
     tit(L,"Parcelas sorteadas",330,56)
@@ -73,6 +98,7 @@ def S3(L,t,t0=11.4):
         pill(L,540,1320,f"{v} m³/ha",70*max(0.4,min(1.1,p)),(60,40,0,240),AMBc,AMBc,padx=60)
         L.text((540,1420),"estimativa de 1 parcela",38,WH,False,stroke=3)
 def S4(L,t,t0=15.9,t1=21.6):
+    t1=BND[5]
     tit(L,"Soma de parcelas",330,56)
     gx0,gx1,gy0,gy1=140,980,540,1190
     L.rrect((gx0-30,gy0-40,gx1+30,gy1+40),16,CARD,LN,3)
@@ -117,10 +143,10 @@ def S7(L,t,t0=33.3):
     for k,tx in enumerate(["CV = 40%","E = 10%","t ≈ 2"]):
         a=t0+0.3+k*0.9
         if t>a: pill(L,540,560+k*130,tx,52*max(.5,min(1.1,P(t,a))),(14,40,22,240),LN,WH,padx=70)
-    if t>t0+3.2:
-        p=P(t,t0+3.2); L.text((540,1000),"n = 2² × 0,40² ÷ 0,10²",int(50*max(.4,min(1.05,p))),WH,stroke=3)
-    if t>t0+4.2:
-        v=int(64*min(1,(t-t0-4.2)/0.8)); p=P(t,t0+4.2)
+    if t>t0+3.0:
+        p=P(t,t0+3.0); L.text((540,1000),"n = 2² × 0,40² ÷ 0,10²",int(50*max(.4,min(1.05,p))),WH,stroke=3)
+    if t>t0+5.3:
+        v=int(64*min(1,(t-t0-5.3)/0.8)); p=P(t,t0+5.3)
         pill(L,540,1230,f"{v} parcelas",int(86*max(.4,min(1.1,p))),(60,40,0,240),AMBc,AMBc,padx=70)
 def S8(L,t,t0=39.5):
     tit(L,"A variação pesa ao quadrado",330,46)
@@ -149,8 +175,8 @@ def S9(L,t,t0=44.7):
 def S10(L,t,t0=49.9):
     p=P(t,t0+0.1,0.6); L.text((540,880),"Curta e siga",int(100*max(.3,p)),WH,stroke=5); L.text((540,1010),"o perfil",int(100*max(.3,p)),AMBc,stroke=5)
     L.text((540,1180),"@sylv_solutions",52,WH,False,stroke=3)
-BND=[0,6.2,11.45,15.9,21.6,27.3,33.3,39.5,44.7,49.9,TOTAL]
-FN=[S1,S2,S3,S4,S5,S6,S7,S8,S9,S10]
+BND=[0]+[round(a-0.15,2) for a,b in TT[1:]]+[TOTAL]
+FN=[S0,S1,S2,S3,S4,S5,S6,S7,S8,S9,S10]
 SCx=[]
 for i,f in enumerate(FN):
     a=BND[i]-(0.25 if i else 0); b=BND[i+1]+0.25
@@ -161,7 +187,7 @@ def wrapper(f,a0):
         except TypeError: return f(L,t)
     return g
 SC=[(wrapper(f,a),a,b) for f,a,b in SCx]
-fs.TC=[BND[i] for i in (2,4,6,8)]; fs.MC=[BND[i] for i in (1,3,5,7,9)]
+fs.TC=[BND[i] for i in (2,4,6,8,10)]; fs.MC=[BND[i] for i in (1,3,5,7,9)]
 fs.ALL=sorted(BND[:-1]+[TOTAL]); fs.TOTAL=TOTAL
 # subtitles
 import re

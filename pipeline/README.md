@@ -12,3 +12,13 @@ Fluxo: (1) escrever lines.json (uma fala por item; última = "Curta e siga o per
 (4) render em 2 processos: python3 sa/sa.py render /tmp/a.mp4 0 M ; render /tmp/b.mp4 M N ; ffmpeg concat; sfx.py (ajustar eventos); mux com sa.wav + sfx.wav (sfx volume 0.4), -t duração
 (5) commit em reels/<nome>.mp4 (git pull --rebase antes; aguardar raw.githubusercontent responder 206) e postar via Windsor: Instagram conta 17841475532917713 (instagram_create_video_post, thumb_offset em ms), YouTube conta 161843 (youtube_upload_video, public, título com #Shorts).
 Regras: marca verde #1B4332, logo branca no topo, legenda embaixo, fecho "Curta e siga o perfil", sem CTA de link/curso, sem logos oficiais de terceiros, sem imagens/voz de terceiros; só números verificados em fonte ou marcados como ilustrativos/simulação.
+
+
+## ATUALIZAÇÃO: voz via ElevenLabs (substitui o piper/tts.py)
+O domínio elevenlabsusercontent.com está liberado: dá para baixar áudio por curl.
+1. creative_create_flow; creative_generate_speech (voz Brian V4EwucLeOdud0GK978gm, eleven_v4, generations_count 1) com as falas em parágrafos separados por linha em branco (use "..." para pausas); o texto vai em pt-BR por extenso (números por extenso).
+2. creative_transcribe_audio (connect_from = node do áudio), depois creative_get_flow_run_status: baixe com curl o mp3 (generation_links.download_url do áudio) para sa/voz.mp3 e o words_download_url para sa/words.json.
+3. Salve as falas em sa/lines.json (uma por item, MESMO número de palavras do texto falado) e rode python3 timing.py -> tm.json (tempos de cada fala). BND das cenas = início de cada fala - 0.15.
+4. sa.py: cena i = fala i (S0, S1... em FN); ajustar os tempos internos das cenas e sfx.py (eventos relativos a b[i]). Conferir quadros (python3 sa/sa.py frames ...), renderizar em 2 processos com `&` e `wait`.
+5. Mux local: ffmpeg -i video -i voz.mp3 -i sfx.wav -filter_complex "[1:a]aresample=44100[n];[2:a]aresample=44100,volume=0.4[s];[n][s]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a]" ... -t DURACAO.
+Limite: o plano Windsor permite 1 upload no YouTube por dia (Instagram não tem esse limite). Se o upload falhar por limite, registre a linha em pipeline/youtube_pending.txt (caminho|título|descrição) e tente enviar os pendentes antes de cada nova rodada (um por dia).
