@@ -22,3 +22,11 @@ O domínio elevenlabsusercontent.com está liberado: dá para baixar áudio por 
 4. sa.py: cena i = fala i (S0, S1... em FN); ajustar os tempos internos das cenas e sfx.py (eventos relativos a b[i]). Conferir quadros (python3 sa/sa.py frames ...), renderizar em 2 processos com `&` e `wait`.
 5. Mux local: ffmpeg -i video -i voz.mp3 -i sfx.wav -filter_complex "[1:a]aresample=44100[n];[2:a]aresample=44100,volume=0.4[s];[n][s]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a]" ... -t DURACAO.
 Limite: o plano Windsor permite 1 upload no YouTube por dia (Instagram não tem esse limite). Se o upload falhar por limite, registre a linha em pipeline/youtube_pending.txt (caminho|título|descrição) e tente enviar os pendentes antes de cada nova rodada (um por dia).
+
+## REGRAS DE REALISMO E LINGUAGEM (pedido do Borges, 18/12/2026) — LEIA ANTES DE ESCREVER O ROTEIRO
+O público é de engenheiros florestais e estudantes. O texto precisa soar como a prática real de campo, sem frases estranhas ao ofício.
+- Nunca sugira cenas irreais de campo. Ex.: ninguém sobe em árvore para medir altura; usa-se hipsômetro/clinômetro, trena, suta, fita diamétrica (DAP a 1,30 m), vara/telescópica, laser etc. Em metáforas (como a do vinho), a comparação não pode virar uma prática falsa de campo.
+- Use termos técnicos corretos do inventário brasileiro (parcela, unidade amostral, DAP, CAP, altura comercial/total, CV, erro de amostragem, intensidade amostral, estratos, UPA/UT, PMFS, censo ou inventário 100%).
+- Se não tiver certeza de uma prática de campo ou norma, pesquise; se continuar em dúvida, simplifique o texto em vez de inventar.
+- O Borges se ofereceu para enviar material de apoio (normas, apostilas, exemplos de campo). Se faltar base para um tema, termine o relato final dizendo qual material ajudaria, para ele enviar depois.
+- Revise o roteiro final perguntando: "um engenheiro florestal acharia isso estranho ou errado?". Se sim, reescreva antes de gerar a voz.
