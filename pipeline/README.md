@@ -155,3 +155,4 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 - Equívoco comum: "se em 10 ha preciso de 30 parcelas, em 20 ha preciso de 60 e em 40 ha, 120". NÃO é diretamente proporcional.
 - Explicação correta (conferir antes de publicar): o número de parcelas depende da variabilidade da floresta (CV) e do erro admitido, n = t²·CV²/E²; a área só pesa através da correção de população finita, então depois que a área é grande, dobrar a área quase não aumenta n (tende a estabilizar). Áreas pequenas é que mudam mais. Usar números ILUSTRATIVOS (simulação) e deixar claro.
 - Ele ainda estava pensando em outros equívocos; perguntar de novo depois (uma pergunta por vez).
+- Exemplo do Borges (ilustrativo, "só para dar uma ideia"): se em 20 ha precisou de 60 parcelas, em 40 ha talvez só 70, 75 ou 80 no máximo; não dobra para 120. Usar assim, marcado como exemplo ilustrativo (não como regra nem dado real).
