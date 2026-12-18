@@ -129,3 +129,7 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 - O volume sai de EQUAÇÃO VOLUMÉTRICA AJUSTADA (não fator de forma), feita no Excel. Ele lembra (sem certeza) que é a de "Rollin et al. 2006", disponibilizada pelo ICMBio e muito usada para floresta nativa.
 - Referência real encontrada: ROLIM, S.G.; COUTO, H.T.Z.; JESUS, R.M.; FRANÇA, J.T. (2006). Modelos volumétricos para a Floresta Nacional do Tapirapé-Aquirí, Serra dos Carajás (PA). Acta Amazonica 36(1): 107-114. Baseada em 55 árvores cubadas (DAP, altura comercial do fuste, volume do fuste); modelos logarítmicos. O sobrenome correto é ROLIM (não Rollin).
 - Não citar os coeficientes da equação nem afirmar que é "a mais usada" sem abrir o artigo (acta.inpa.gov.br/fasciculos/36-1/PDF/v36n1a13.pdf). Pode dizer genericamente que usa-se equação volumétrica ajustada para floresta nativa, e que o ideal é a local.
+
+### Expansão para hectare (fonte: Borges, por voz, 18/12/2026)
+- Simples: regra de três pela área da parcela. Parcela de 10 x 50 m = 500 m² = 0,05 ha. Exemplo dele: 5 m³ na parcela -> 5 / 0,05 = 100 m³/ha. (Na fala ele disse "0,5 ha" por engano; o correto é 0,05 ha.) Para o total da área, extrapola-se pelo hectare. Sem fator de expansão complicado.
+- Exemplos em vídeo: usar 0,05 ha para 10x50 e marcar números como ilustrativos.
