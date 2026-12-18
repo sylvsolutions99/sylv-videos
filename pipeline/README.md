@@ -138,3 +138,4 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 - Tudo vai numa aba específica de erro amostral no Excel. Puxa os volumes por parcela, já DESCONSIDERANDO outliers (escore Z > 3 ou < -3; ele falou "parcelas/árvores", não ficou claro se o filtro é por parcela ou por árvore — não afirmar qual nos vídeos).
 - Em seguida calcula média, variância, desvio padrão, coeficiente de variação, até chegar ao erro amostral.
 - Limite de erro exigido (ex.: 10%) e probabilidade: ele não confirmou; verificar na norma antes de citar.
+- Confirmado por ele: limite de erro amostral é 10% (padrão). Ainda não confirmou a probabilidade (ex.: 90% ou 95%) nem o texto da norma; não citar o artigo/IN sem conferir.
