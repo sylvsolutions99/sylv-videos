@@ -56,3 +56,10 @@ Atenção: a versão anterior que dizia "fuste com 4 classes" foi corrigida por 
 
 ### Quando usar censo (fonte: Borges, por voz, 18/12/2026)
 Em floresta nativa a norma/órgão ambiental NÃO costuma pedir censo. O censo é normalmente para áreas de árvores isoladas (pasto, áreas não florestais), onde a norma recomenda. Não afirmar nos vídeos que o censo é exigido em supressão ou plano de manejo de floresta. Se citar a norma, verificar o texto em fonte oficial antes.
+
+### Medição do DAP em casos especiais (fonte: Borges, por voz, 18/12/2026)
+- Instrumento: fita métrica (fita diamétrica/CAP) em volta do tronco.
+- Árvore inclinada: a fita acompanha o tronco (não se estica na horizontal); mede-se onde o comprimento ao longo do tronco dá 1,30 m.
+- Sapopema (raiz tabular) grande que chega a 1,30 m: mede-se ACIMA da sapopema, quando possível.
+- Deformação/doença/engrossamento anormal bem na altura do DAP: usar bom senso. Não registrar o valor inflado; medir mais abaixo e usar esse valor, ou medir mais abaixo e descontar cerca de 1 cm.
+- É ajuste por senso comum, não regra rígida. Não afirmar em vídeo como norma oficial.
