@@ -139,3 +139,8 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 - Em seguida calcula média, variância, desvio padrão, coeficiente de variação, até chegar ao erro amostral.
 - Limite de erro exigido (ex.: 10%) e probabilidade: ele não confirmou; verificar na norma antes de citar.
 - Confirmado por ele: limite de erro amostral é 10% (padrão). Ainda não confirmou a probabilidade (ex.: 90% ou 95%) nem o texto da norma; não citar o artigo/IN sem conferir.
+
+### Outliers: por árvore (fonte: Borges, por voz, 18/12/2026) — esclarece a nota anterior
+- O escore Z (|Z| > 3) é calculado POR ÁRVORE, não por parcela. Retirar uma parcela inteira é difícil e não é o padrão.
+- As árvores outliers são desconsideradas SÓ no cálculo do erro amostral; continuam no inventário todo (volume total etc.).
+- O relatório informa isso de forma bem destacada: "árvores outliers foram desconsideradas para fins de erro amostral".
