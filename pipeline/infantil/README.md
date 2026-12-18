@@ -1,0 +1,60 @@
+# Aprendendo de Cedo — pipeline de clipes musicais infantis (autônomo)
+
+Canal infantil do Borges no YouTube, público de 4 a 12 anos. Formato decidido em 18/12/2026 a partir dos modelos
+que ele mandou (clipes musicais infantis com personagem animado): **música ORIGINAL curta, cantada, com a Bia Broto
+animada e legenda karaokê**. Vertical 1080x1920 (Shorts), 60 a 90 s de música + fecho falado.
+Exemplo aprovado como base: `infantil/videos/agua-sol-terra.mp4` (cena em `cena_exemplo_agua_sol_terra.py`).
+
+## Identidade
+- Personagem: **Bia Broto**, brotinho verde com duas folhas redondas, rosto alegre (desenhada por `bia()` em `bia_lib.py`).
+  Sempre a mesma; pode ganhar acessórios simples (flor, chapéu, óculos) desenhados no código.
+- Voz da Bia nas falas: ElevenLabs voice_id `HReOQZPV9tH5iTEnSbGo` (Bianca, jovem brasileira), modelo eleven_v4.
+- Fecho falado em TODO vídeo: "Pronto! Agora você está um por cento mais inteligente!" (na legenda: "1%"),
+  com o selo "+1%" (`badge`) e confete.
+- Marca d'água: `marca_icone.png` no canto superior direito (`watermark()`), já incluída no frame.
+- Cores: céu azul, grama #6BCB4F, solo marrom, verde #2E7D32 nos contornos; fonte Poppins Bold.
+- YouTube: sempre made_for_kids TRUE. Nada de pedir curtida/inscrição, propaganda, nada assustador.
+
+## Passo a passo
+1. Setup: `pip install --break-system-packages cairocffi` (ffmpeg já existe). Trabalhe em /home/claude/kid:
+   `mkdir -p /home/claude/kid && cp pipeline/infantil/{bia_lib.py,marca_icone.png} /home/claude/kid/`.
+2. Tema: escolha um tema NOVO (veja `infantil/temas.txt`). Alterne: natureza/ciências, números, cores, letras/vogais,
+   bichos, corpo humano, hábitos (escovar dentes, lavar as mãos, dormir), estações/clima, formas, dias da semana.
+   Conteúdo sempre verdadeiro (confira fatos de ciência com WebSearch se tiver dúvida).
+3. Letra (pt-BR, original): 2 estrofes de 4 versos + refrão de 4 versos repetido 2x + final curto. Versos curtos,
+   rimas simples, refrão que ensina o tema. Uma frase por verso terminando em pontuação.
+4. Música: `creative_create_flow`, depois `creative_generate_in_flow` com node_type music, model eleven_music_v2_5,
+   generations_count 1, prompt = descrição do som (ex.: "Cheerful Brazilian children's song, about 70 seconds, sung in
+   Brazilian Portuguese by a bright, sweet young female voice with clear diction. Bouncy pop for kids ~110 BPM,
+   ukulele, glockenspiel, hand claps, playful bass and soft drums; simple catchy melody, very clear lyrics...")
+   + "\n\nLyrics:\n[Verse 1]...[Chorus]...". Varie instrumentos/ritmo entre clipes (marchinha, forró infantil, reggae
+   leve, pop, ciranda) para não ficarem iguais. Custo ~450 créditos.
+5. Fecho: `creative_generate_speech` (mesmo flow, voice HReOQZPV9tH5iTEnSbGo, eleven_v4, generations_count 1):
+   "[excited] Pronto! Agora você está um por cento mais inteligente!" (~32 créditos; o resultado já traz `words`).
+6. Transcrição: `creative_transcribe_audio` com connect_from = node da música (~385 créditos), depois
+   `creative_get_flow_run_status`. CONFIRA que o texto transcrito bate com a letra. Baixe com curl (domínio
+   elevenlabsusercontent.com liberado): o mp3 da música (`media[].url`) -> musica.mp3, o da fala -> fecho.mp3,
+   e o `words_download_url` -> words.json. Salve as palavras do fecho em fecho_words.json (lista com text/start/end;
+   troque "um por cento" por um item "1%").
+7. Cena: copie `cena_exemplo_agua_sol_terra.py` para `cena_<slug>.py` e reescreva `draw_frame(ctx, t)` para o tema,
+   usando os tempos das palavras (`W_('palavra', n)`). Ferramentas em bia_lib: sky, clouds, ground, sun, cloud, rain,
+   drop, soil_mound, flower, star, note, confetti, badge, card (placa com palavra/número/cor), seed, roots, bia,
+   caption (karaokê), singing (boca), watermark. Para temas novos (bichos, números, cores...) crie funções novas de
+   desenho simples e fofas no próprio arquivo da cena (ou em bia_lib se forem reaproveitáveis) — nunca use imagens
+   de terceiros nem personagens conhecidos. Regras de layout: personagem em X=540 no chão (GROUND=1150), escala
+   BS=1.45; elementos de ensino no céu (y 200–700); legenda fica em CAP_Y=1395 (não ponha nada importante abaixo
+   de 1150 nem acima de y=150); a cada verso deve haver uma imagem que mostre o que está sendo cantado.
+8. Conferir: `python3 cena_<slug>.py sheet t1,t2,...` (12 a 16 tempos cobrindo todo o clipe) -> /tmp/sheet.png e
+   OLHE. Corrija sobreposições de texto, elementos cortados e ícone escondido atrás da Bia.
+9. Render em 2 processos: `python3 cena_<slug>.py render /tmp/a.mp4 0 M & python3 cena_<slug>.py render /tmp/b.mp4 M DUR & wait`,
+   concat (ffmpeg -f concat), e mux:
+   `ffmpeg -i v.mp4 -i musica.mp3 -i fecho.mp3 -filter_complex "[1:a]aresample=44100[m];[2:a]aresample=44100,adelay=MS|MS,volume=1.3[f];[m][f]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -t DUR out.mp4`
+   (MS = início do fecho em ms = duração da música + 300). Confira 3–4 quadros do mp4 final e o ffprobe.
+10. Salvar em `infantil/videos/<slug>.mp4`, adicionar linha em `infantil/temas.txt` (slug | tema | data), commit/push.
+11. Publicar: Windsor `youtube_upload_video`, conta do canal "Aprendendo de Cedo" (NUNCA a da Sylv, 161843),
+    public, made_for_kids true, título "<Tema> 🌱 Música Infantil #Shorts", descrição curta para os pais.
+    Fila: se o canal não estiver conectado ou estourar o limite diário do plano Windsor, adicione
+    `caminho|título|descrição` em `infantil/youtube_pending.txt`; sempre tente publicar o item mais antigo da fila
+    antes do vídeo novo.
+
+Custo por clipe ≈ 870 créditos ElevenLabs (música 450 + transcrição 385 + fala 32).
