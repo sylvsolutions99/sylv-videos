@@ -144,3 +144,9 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 - O escore Z (|Z| > 3) é calculado POR ÁRVORE, não por parcela. Retirar uma parcela inteira é difícil e não é o padrão.
 - As árvores outliers são desconsideradas SÓ no cálculo do erro amostral; continuam no inventário todo (volume total etc.).
 - O relatório informa isso de forma bem destacada: "árvores outliers foram desconsideradas para fins de erro amostral".
+
+### Quando o erro passa de 10% — PONTO DELICADO, SÓ CONTEXTO INTERNO, NÃO USAR EM VÍDEO (Borges, 18/12/2026)
+- Ele próprio sinalizou que é um ponto delicado. Não publicar, não ensinar como "truque", não sugerir que se ajusta critério para bater o erro.
+- Realidade de empresa: voltar ao campo para instalar mais parcelas bagunça o cronograma; só em casos extremos. Normalmente já se instala parcela suficiente para bater o erro (planejamento prévio da suficiência).
+- Quando não bate de primeira, às vezes revisa-se o critério de outlier (ex.: |Z| > 8 em vez de 3), o que reintroduz árvores de volume alto e reduz a diferença entre parcelas -> menor variância -> menor erro.
+- Nos vídeos: pode-se dizer apenas o que é correto e neutro: o erro depende da variância entre parcelas; mais parcelas ou menor variabilidade reduzem o erro; o ideal é planejar o número de parcelas antes do campo (ligado ao vídeo de suficiência amostral). O critério de outlier deve ser declarado no relatório.
