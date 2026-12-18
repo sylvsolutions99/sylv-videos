@@ -120,3 +120,7 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 - Checagens que ele faz depois de digitar: (1) DAP compatível com o nível/estrato em que a árvore foi lançada; (2) DAP fora da curva/valor absurdo; (3) altura absurda ou erro de digitação; (4) altura comercial maior que altura total (erro comum de digitação); (5) padronização geral dos dados.
 - Ainda NÃO respondido: como o volume é calculado (equação ajustada ou fator de forma). Perguntar depois. Não afirmar nos vídeos.
 - Regra de conduta: fazer UMA pergunta por vez ao Borges e esperar a resposta.
+
+### Conferência de nomes científicos (fonte: Borges, por voz, 18/12/2026)
+- Depois dos DAP/alturas, ele confere os nomes científicos. Antes ele fazia manualmente: pegava os nomes que não estavam na lista de espécies da empresa (nomes novos) e verificava no Flora e Funga do Brasil (Reflora) se o nome era válido ou sinônimo antigo, já alterado. Hoje ele já AUTOMATIZOU esse processo (detalhe de como ainda não informado).
+- Bom tema de vídeo: nome científico desatualizado/sinônimo e checagem no Reflora (verificar o nome oficial do site antes de citar).
