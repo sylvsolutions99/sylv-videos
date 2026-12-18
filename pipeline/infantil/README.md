@@ -51,10 +51,16 @@ Exemplo aprovado como base: `infantil/videos/agua-sol-terra.mp4` (cena em `cena_
    `ffmpeg -i v.mp4 -i musica.mp3 -i fecho.mp3 -filter_complex "[1:a]aresample=44100[m];[2:a]aresample=44100,adelay=MS|MS,volume=1.3[f];[m][f]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -t DUR out.mp4`
    (MS = início do fecho em ms = duração da música + 300). Confira 3–4 quadros do mp4 final e o ffprobe.
 10. Salvar em `infantil/videos/<slug>.mp4`, adicionar linha em `infantil/temas.txt` (slug | tema | data), commit/push.
-11. Publicar: Windsor `youtube_upload_video`, conta do canal "Aprendendo de Cedo" (NUNCA a da Sylv, 161843),
-    public, made_for_kids true, título "<Tema> 🌱 Música Infantil #Shorts", descrição curta para os pais.
-    Fila: se o canal não estiver conectado ou estourar o limite diário do plano Windsor, adicione
-    `caminho|título|descrição` em `infantil/youtube_pending.txt`; sempre tente publicar o item mais antigo da fila
-    antes do vídeo novo.
+11. Publicar pelo BUFFER (gratuito; o Windsor só permite 1 envio de YouTube por dia e esse fica para a Sylv):
+    organização Buffer `6b254fc6464ba73689777e5c`, canal YouTube "Aprendendo de cedo" `6b255025b77058c0401149b9`
+    (NUNCA os canais da Sylv: `6b25505cb77058c040114c90` YouTube e `6b2550a7b77058c040115051` Instagram).
+    a) `upload_asset` com url = raw.githubusercontent.com/sylvsolutions99/sylv-videos/main/infantil/videos/<slug>.mp4
+       (depois do push; se vier status processing, confira com `list_assets` até ready);
+    b) `create_post`: channelId acima, schedulingType automatic, mode shareNow, text = descrição curta para os pais +
+       3 hashtags (#musicainfantil #aprendendodecedo #biabroto), assets [{video:{id}}], metadata.youtube =
+       {type: short, title: "<Tema> 🌱 Música Infantil #Shorts", categoryId: "10", madeForKids: true, privacy: public}.
+    O vídeo com o título/legenda primeiro publicado foi "Água, Sol e Terra" (18/12/2026, status sent).
+    Se o Buffer falhar (canal desconectado, limite), adicione `caminho|título|descrição` em `infantil/youtube_pending.txt`
+    e tente o item mais antigo da fila antes do próximo vídeo.
 
 Custo por clipe ≈ 870 créditos ElevenLabs (música 450 + transcrição 385 + fala 32).
