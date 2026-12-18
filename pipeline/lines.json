@@ -1,13 +1,11 @@
-[
-"Pra saber a qualidade de um vinho, eu não preciso tomar a garrafa toda.",
-"Na floresta é igual. Dez mil árvores, eu meço só duzentas, e erro o volume em menos de dez por cento. Como?",
-"Primeiro: o sorteio. As parcelas caem em lugares aleatórios, não onde é mais fácil chegar.",
-"Cada parcela mede um pedaço pequeno, e dá uma estimativa de volume por hectare.",
-"Uma parcela sozinha erra muito. Mas conforme você soma parcelas, a média vai se estabilizando.",
-"O que decide quantas parcelas você precisa é a variação da floresta. O coeficiente de variação.",
-"A conta é esta: n é igual a t ao quadrado, vezes C V ao quadrado, dividido pelo erro ao quadrado.",
-"Com C V de quarenta por cento, erro admitido de dez, e t perto de dois, dá sessenta e quatro parcelas.",
-"Dobrou a variação? Precisa de quatro vezes mais parcelas. Porque tudo entra ao quadrado.",
-"É por isso que floresta homogênea pede poucas parcelas, e floresta heterogênea pede muitas.",
-"Curta e siga o perfil."
-]
+["Pra saber quanto cabe num copo em forma de cone, eu não uso a conta do cilindro.",
+"Árvore é igual. Se eu tratar o tronco como um cilindro perfeito, o volume sai quase o dobro do real.",
+"Primeiro, eu meço o D A P: o diâmetro a um metro e trinta do chão.",
+"Com ele, calculo a área basal, que é a área do círculo do tronco: pi vezes D A P ao quadrado, dividido por quarenta mil.",
+"Um tronco com trinta centímetros de D A P tem cerca de sete centésimos de metro quadrado de área basal.",
+"Multiplico pela altura, vinte metros, e tenho o volume do cilindro: um vírgula quatro metros cúbicos.",
+"Só que o tronco afina da base até a ponta. Ele não é um cilindro.",
+"Por isso entra o fator de forma: a razão entre o volume real e o volume do cilindro.",
+"Num estudo da Embrapa em Rondônia, seis povoamentos de eucalipto ficaram entre zero vírgula quarenta e cinco e zero vírgula cinquenta e oito.",
+"Com fator zero vírgula cinco, o volume cai para zero vírgula sete metros cúbicos... metade do cilindro.",
+"Curta e siga o perfil."]
