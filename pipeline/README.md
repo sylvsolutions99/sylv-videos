@@ -73,3 +73,6 @@ Em floresta nativa a norma/órgão ambiental NÃO costuma pedir censo. O censo �
 - Subparcela de 10 x 10 m (os primeiros 10 m): mede o estrato S1.
 - Parcela inteira de 10 x 50 m: mede o estrato S2.
 - Pendente de confirmar com ele: critério de inclusão de cada estrato (DAP mínimo / altura) de S1, S2, R1, R2 e como a 5x5 e a 1x1 se chamam; terminologia exata. Não inventar os cortes nos vídeos.
+
+### Critérios de regeneração (R1/R2) — NÃO CONFIRMADOS, NÃO USAR EM VÍDEO (Borges, 18/12/2026)
+De memória, sem certeza: R1 = sem DAP, herbácea e mudinhas, < 1 m; R2 = < 1,5 m. Ele mesmo disse que não tem certeza e que não é bom colocar. Os cortes de DAP de S1 e S2 também não foram informados. Só usar depois de confirmar na IN/fonte oficial (e não citar números sem isso). Em vídeo, falar apenas de forma geral: subparcelas aninhadas, menores para regeneração, maiores para árvores.
