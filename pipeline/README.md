@@ -35,4 +35,5 @@ O público é de engenheiros florestais e estudantes. O texto precisa soar como 
 ### Censo florestal (18/12/2026)
 - Faz-se censo normalmente em área de pasto com árvores isoladas, ou em qualquer área de árvores isoladas (não é vegetação de floresta). Nesses casos o ideal é o censo.
 - Em área de floresta, o censo também é usado quando a área é muito pequena e se quer medir só as árvores maiores (exemplo dado: acima de 40 cm de DAP), aplicando um filtro por tamanho, o que reduz o número de árvores.
-- Ainda não confirmado por ele: marcação/identificação das árvores no campo (plaqueta, numeração, GPS), quem exige censo por norma. Se for usar, pesquise ou marque como "em geral".
+- Localização/identificação das árvores no campo: usa-se GPS para marcar o ponto de cada árvore (confirmado por ele).
+- Ainda não confirmado por ele: plaqueta/numeração, quem exige censo por norma, quais dados são anotados por árvore. Se for usar, pesquise ou marque como "em geral".
