@@ -30,3 +30,9 @@ O público é de engenheiros florestais e estudantes. O texto precisa soar como 
 - Se não tiver certeza de uma prática de campo ou norma, pesquise; se continuar em dúvida, simplifique o texto em vez de inventar.
 - O Borges se ofereceu para enviar material de apoio (normas, apostilas, exemplos de campo). Se faltar base para um tema, termine o relato final dizendo qual material ajudaria, para ele enviar depois.
 - Revise o roteiro final perguntando: "um engenheiro florestal acharia isso estranho ou errado?". Se sim, reescreva antes de gerar a voz.
+
+## CONHECIMENTO DE CAMPO DO BORGES (fonte: ele mesmo, por voz; usar como base, tem prioridade sobre suposições)
+### Censo florestal (18/12/2026)
+- Faz-se censo normalmente em área de pasto com árvores isoladas, ou em qualquer área de árvores isoladas (não é vegetação de floresta). Nesses casos o ideal é o censo.
+- Em área de floresta, o censo também é usado quando a área é muito pequena e se quer medir só as árvores maiores (exemplo dado: acima de 40 cm de DAP), aplicando um filtro por tamanho, o que reduz o número de árvores.
+- Ainda não confirmado por ele: marcação/identificação das árvores no campo (plaqueta, numeração, GPS), quem exige censo por norma. Se for usar, pesquise ou marque como "em geral".
