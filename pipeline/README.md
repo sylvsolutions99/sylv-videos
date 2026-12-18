@@ -38,13 +38,18 @@ O público é de engenheiros florestais e estudantes. O texto precisa soar como 
 - Localização/identificação das árvores no campo: usa-se GPS para marcar o ponto de cada árvore (confirmado por ele).
 - Ainda não confirmado por ele: plaqueta/numeração, quem exige censo por norma, quais dados são anotados por árvore. Se for usar, pesquise ou marque como "em geral".
 
-### Ficha de campo do inventário (ordem usada pelo Borges na última empresa; fonte: ele, por voz, 18/12/2026)
-Algumas colunas são recomendáveis mas não obrigatórias. Sequência da ficha:
+### Ficha de campo do inventário (ordem usada pelo Borges na última empresa; fonte: ele, por voz, 18/12/2026; versão corrigida por ele)
+Algumas colunas são recomendáveis mas não obrigatórias. Sequência:
 1. Número da parcela
-2. Número da árvore (do indivíduo, dentro daquela parcela)
-3. Nome da espécie
-4. DAP
-5. Altura total
-6. Altura comercial
-7. Qualidade do fuste, classes: 1 = fuste reto; 2 = fuste meio reto (levemente torto); 3 = fuste muito torto; 4 = fuste quebrado.
-(Ele ainda vai complementar se houver mais colunas; no censo a localização é por GPS e não há "parcela".)
+2. Número da árvore (do indivíduo, dentro da parcela)
+3. Número do fuste (quando a árvore tem mais de um fuste: bifurcou antes de 1,30 m; mede-se cada fuste com DAP > 10 cm e anota-se árvore 1 fuste 1, árvore 1 fuste 2 etc.)
+4. Nome da espécie
+5. DAP (de cada fuste)
+6. Altura total
+7. Altura comercial
+8. Qualidade do fuste, 3 classes: 1 = reto; 2 = meio torto; 3 = quebrado.
+9. Qualidade da árvore (sanidade), 4 classes: 1 = sã/boa; 2 = meio avariada; 3 = doente; 4 = morta.
+10. Presença de liana (cipó): sim/não
+11. Presença de epífita: sim/não (informação importante)
+(No censo a localização é por GPS e não há "parcela". Ele pode complementar mais colunas.)
+Atenção: a versão anterior que dizia "fuste com 4 classes" foi corrigida por ele: fuste tem 3 classes e a árvore tem 4.
