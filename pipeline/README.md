@@ -124,3 +124,8 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 ### Conferência de nomes científicos (fonte: Borges, por voz, 18/12/2026)
 - Depois dos DAP/alturas, ele confere os nomes científicos. Antes ele fazia manualmente: pegava os nomes que não estavam na lista de espécies da empresa (nomes novos) e verificava no Flora e Funga do Brasil (Reflora) se o nome era válido ou sinônimo antigo, já alterado. Hoje ele já AUTOMATIZOU esse processo (detalhe de como ainda não informado).
 - Bom tema de vídeo: nome científico desatualizado/sinônimo e checagem no Reflora (verificar o nome oficial do site antes de citar).
+
+### Volume (fonte: Borges, por voz, 18/12/2026; referência confirmada por busca)
+- O volume sai de EQUAÇÃO VOLUMÉTRICA AJUSTADA (não fator de forma), feita no Excel. Ele lembra (sem certeza) que é a de "Rollin et al. 2006", disponibilizada pelo ICMBio e muito usada para floresta nativa.
+- Referência real encontrada: ROLIM, S.G.; COUTO, H.T.Z.; JESUS, R.M.; FRANÇA, J.T. (2006). Modelos volumétricos para a Floresta Nacional do Tapirapé-Aquirí, Serra dos Carajás (PA). Acta Amazonica 36(1): 107-114. Baseada em 55 árvores cubadas (DAP, altura comercial do fuste, volume do fuste); modelos logarítmicos. O sobrenome correto é ROLIM (não Rollin).
+- Não citar os coeficientes da equação nem afirmar que é "a mais usada" sem abrir o artigo (acta.inpa.gov.br/fasciculos/36-1/PDF/v36n1a13.pdf). Pode dizer genericamente que usa-se equação volumétrica ajustada para floresta nativa, e que o ideal é a local.
