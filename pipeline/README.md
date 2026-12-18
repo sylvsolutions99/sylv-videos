@@ -114,3 +114,9 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 - Ajustes iniciais: alturas fora do esperado (estimadas em campo) e nomes de espécie.
 - Nomes: ao buscar o nome numa base/lista, às vezes não bate ou a espécie não ocorre na região; pede-se à equipe que reveja a identificação.
 - Ele diz que é "o padrão", não algo catastrófico: não dramatizar nos vídeos.
+
+### Conferência dos dados e ferramenta de cálculo (fonte: Borges, por voz, 18/12/2026)
+- Os dados da ficha de papel são digitados em Excel; o Excel é a ferramenta de processamento na empresa onde ele trabalhava (R/outro software não mencionado).
+- Checagens que ele faz depois de digitar: (1) DAP compatível com o nível/estrato em que a árvore foi lançada; (2) DAP fora da curva/valor absurdo; (3) altura absurda ou erro de digitação; (4) altura comercial maior que altura total (erro comum de digitação); (5) padronização geral dos dados.
+- Ainda NÃO respondido: como o volume é calculado (equação ajustada ou fator de forma). Perguntar depois. Não afirmar nos vídeos.
+- Regra de conduta: fazer UMA pergunta por vez ao Borges e esperar a resposta.
