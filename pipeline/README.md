@@ -63,3 +63,13 @@ Em floresta nativa a norma/órgão ambiental NÃO costuma pedir censo. O censo �
 - Sapopema (raiz tabular) grande que chega a 1,30 m: mede-se ACIMA da sapopema, quando possível.
 - Deformação/doença/engrossamento anormal bem na altura do DAP: usar bom senso. Não registrar o valor inflado; medir mais abaixo e usar esse valor, ou medir mais abaixo e descontar cerca de 1 cm.
 - É ajuste por senso comum, não regra rígida. Não afirmar em vídeo como norma oficial.
+
+### Parcela de campo: tamanho e demarcação (fonte: Borges, por voz, 18/12/2026; exemplo da empresa onde ele trabalhava, NÃO é padrão de todas)
+- Tamanho: segue a IN (instrução normativa) aplicável. Não citar qual IN/artigo sem conferir em fonte oficial. A SEMAS (PA) não exige tamanho padrão de parcela; na prática usa-se 10 m de largura x 50 m de comprimento.
+- Ponto da parcela: piquete de madeira com plaquinha com o número da parcela.
+- Largura: 5 m para a direita e 5 m para a esquerda do piquete, marcados com barra de cano de PVC (~80 cm).
+- Andando ~5 m ao longo da parcela, marca-se mais 5 m para a direita com PVC: delimita a subparcela de 5 x 5 m onde se mede a regeneração (R2).
+- No canto inferior direito dessa 5x5 fica a subparcela de 1 x 1 m, com PVCs menores (os 3 cantos restantes, a 1 m).
+- Subparcela de 10 x 10 m (os primeiros 10 m): mede o estrato S1.
+- Parcela inteira de 10 x 50 m: mede o estrato S2.
+- Pendente de confirmar com ele: critério de inclusão de cada estrato (DAP mínimo / altura) de S1, S2, R1, R2 e como a 5x5 e a 1x1 se chamam; terminologia exata. Não inventar os cortes nos vídeos.
