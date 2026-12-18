@@ -76,3 +76,18 @@ Em floresta nativa a norma/órgão ambiental NÃO costuma pedir censo. O censo �
 
 ### Critérios de regeneração (R1/R2) — NÃO CONFIRMADOS, NÃO USAR EM VÍDEO (Borges, 18/12/2026)
 De memória, sem certeza: R1 = sem DAP, herbácea e mudinhas, < 1 m; R2 = < 1,5 m. Ele mesmo disse que não tem certeza e que não é bom colocar. Os cortes de DAP de S1 e S2 também não foram informados. Só usar depois de confirmar na IN/fonte oficial (e não citar números sem isso). Em vídeo, falar apenas de forma geral: subparcelas aninhadas, menores para regeneração, maiores para árvores.
+
+### Altura, acesso e posição das parcelas (fonte: Borges, por voz, 18/12/2026)
+**Altura (mata nativa):**
+- Na prática a altura é ESTIMADA A OLHO pela equipe experiente. Hipsômetro é o ideal, mas é caro, demorado (anda ~10 m de distância ou mais) e a copa atrapalha. Inventário é feito rápido para render.
+- Não mostrar em vídeo a medição com aparelho como se fosse o normal na mata nativa. Pode citar hipsômetro como o instrumento de referência/ideal, deixando claro que em nativa a estimativa é comum.
+- Altura comercial: até a primeira bifurcação ou primeiro galho grosso, onde ainda se aproveita tora de madeira comercial (critério um pouco relativo).
+
+**Chegar na parcela:**
+- Os pontos são carregados no GPS antes, no escritório. Vai-se de carro/acesso até onde der. Sem trilha, usa-se GPS "ir por ponto" e a bússola dá o rumo; o pessoal que abre a picada (trilha) segue o rumo, desviando de obstáculos e voltando ao rumo.
+- Em cada parcela pega-se ponto GPS inicial e ponto final.
+
+**Posição das parcelas (REGRA DE CONTEÚDO, pedida por ele):**
+- Na teoria o ideal é sorteio aleatório; na prática não é muito bom. Usa-se QGIS para DISTRIBUIR os pontos de modo a amostrar bem toda a floresta (meio aleatório, meio não).
+- Em campo, se o ponto cair em lugar muito ruim ou muito íngreme, desloca-se e instala-se em local melhor.
+- NÃO colocar nos vídeos que "na prática não é aleatório" (ele pediu: não é bom falar isso ao público). Também NÃO afirmar que a escolha é puramente aleatória. Falar de forma neutra: pontos distribuídos para representar bem a floresta, definidos em SIG (QGIS) antes de ir a campo.
