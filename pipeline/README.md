@@ -103,3 +103,7 @@ De memória, sem certeza: R1 = sem DAP, herbácea e mudinhas, < 1 m; R2 = < 1,5 
 - Kits por parcela: cano de PVC na quantidade certa + piquete de madeira, amarrados juntos
 Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada no inventário por parcela.
 - Água: uma ou duas garrafas de 5 litros
+
+### Identificação de espécies em campo (fonte: Borges, por voz, 18/12/2026)
+- Padrão na região (Pará): as empresas têm um identificador botânico (parabotânico/mateiro experiente) na equipe.
+- Em casos raros de não identificar: anota "NI" (não identificada) na ficha, tira foto e coleta material botânico (a transcrição de voz saiu truncada; termo exato não confirmado) para identificar depois e obter o nome.
