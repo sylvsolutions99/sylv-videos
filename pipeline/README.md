@@ -150,3 +150,8 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 - Realidade de empresa: voltar ao campo para instalar mais parcelas bagunça o cronograma; só em casos extremos. Normalmente já se instala parcela suficiente para bater o erro (planejamento prévio da suficiência).
 - Quando não bate de primeira, às vezes revisa-se o critério de outlier (ex.: |Z| > 8 em vez de 3), o que reintroduz árvores de volume alto e reduz a diferença entre parcelas -> menor variância -> menor erro.
 - Nos vídeos: pode-se dizer apenas o que é correto e neutro: o erro depende da variância entre parcelas; mais parcelas ou menor variabilidade reduzem o erro; o ideal é planejar o número de parcelas antes do campo (ligado ao vídeo de suficiência amostral). O critério de outlier deve ser declarado no relatório.
+
+### Ideia de gancho: erro de leigo "parcelas são proporcionais à área" (fonte: Borges, por voz, 18/12/2026)
+- Equívoco comum: "se em 10 ha preciso de 30 parcelas, em 20 ha preciso de 60 e em 40 ha, 120". NÃO é diretamente proporcional.
+- Explicação correta (conferir antes de publicar): o número de parcelas depende da variabilidade da floresta (CV) e do erro admitido, n = t²·CV²/E²; a área só pesa através da correção de população finita, então depois que a área é grande, dobrar a área quase não aumenta n (tende a estabilizar). Áreas pequenas é que mudam mais. Usar números ILUSTRATIVOS (simulação) e deixar claro.
+- Ele ainda estava pensando em outros equívocos; perguntar de novo depois (uma pergunta por vez).
