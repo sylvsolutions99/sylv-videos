@@ -53,3 +53,6 @@ Algumas colunas são recomendáveis mas não obrigatórias. Sequência:
 11. Presença de epífita: sim/não (informação importante)
 (No censo a localização é por GPS e não há "parcela". Ele pode complementar mais colunas.)
 Atenção: a versão anterior que dizia "fuste com 4 classes" foi corrigida por ele: fuste tem 3 classes e a árvore tem 4.
+
+### Quando usar censo (fonte: Borges, por voz, 18/12/2026)
+Em floresta nativa a norma/órgão ambiental NÃO costuma pedir censo. O censo é normalmente para áreas de árvores isoladas (pasto, áreas não florestais), onde a norma recomenda. Não afirmar nos vídeos que o censo é exigido em supressão ou plano de manejo de floresta. Se citar a norma, verificar o texto em fonte oficial antes.
