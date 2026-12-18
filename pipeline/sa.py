@@ -20,202 +20,147 @@ def dashed(L,x0,y0,x1,y1,col,w=5,dash=26):
     for i in range(0,n,2):
         a=i/n;b=min(1,(i+1)/n); L.line([(x0+(x1-x0)*a,y0+(y1-y0)*a),(x0+(x1-x0)*b,y0+(y1-y0)*b)],col,w)
 def tag(L,txt="exemplo ilustrativo",y=395): L.text((540,y),txt,32,(190,210,195,255),False,stroke=3)
-# ---- S0: cone x cilindro
+
+def card(L,box,fill=CARD,ln=LN): L.rrect(box,24,fill,ln,3)
+DK=(60,40,0,240)
+def flame(L,x,y,s,a=255):
+    L.poly([(x,y-90*s),(x+55*s,y+10*s),(x+40*s,y+70*s),(x,y+90*s),(x-40*s,y+70*s),(x-55*s,y+10*s),(x-15*s,y-30*s)],(235,90,40,a),(255,190,60,a),4)
+    L.poly([(x,y),(x+25*s,y+45*s),(x,y+75*s),(x-25*s,y+45*s)],(255,200,60,a))
 def S0(L,t,t0=0.0):
-    tit(L,"Volume: cone ≠ cilindro",330,54)
-    gy0,gy1=620,1180; cx1,cx2=300,780; hw=170
-    p=P(t,0.15,0.6)
-    # cilindro
-    L.rrect((cx1-hw,gy0,cx1+hw,gy1),18,(220,235,230,40),(220,235,230,255),6)
-    f=E(t,0.7,1.8)
-    L.rrect((cx1-hw+6,gy1-(gy1-gy0)*f+6 if f>0 else gy1,cx1+hw-6,gy1-6),12,(255,193,7,200)) if f>0.02 else None
-    # cone (taça)
-    L.poly([(cx2-hw,gy0),(cx2+hw,gy0),(cx2,gy1)],(220,235,230,40),(220,235,230,255),6)
-    if f>0.02:
-        h=(gy1-gy0)*f*1.0; yy=gy1-h; w=hw*(h/(gy1-gy0))
-        L.poly([(cx2-w,yy),(cx2+w,yy),(cx2,gy1-4)],(255,193,7,200))
-    L.text((cx1,gy0-40),"cilindro",40,WH,stroke=3); L.text((cx2,gy0-40),"cone",40,WH,stroke=3)
-    if t>2.4:
-        q=P(t,2.4); pill(L,540,1320,"mesma altura, mesma boca",42*sc(q),(14,40,22,240),LN,WH)
-    if t>3.3:
-        q=P(t,3.3); pill(L,540,1410,"volume diferente",44*sc(q),(60,40,0,240),AMBc,AMBc)
-# ---- S1: tronco real x cilindro
-def S1(L,t,t0=4.73):
+    tit(L,"Carbono da floresta",330,58)
+    cx,yb=540,1250
+    q=E(t,0.2,0.8)
+    L.poly(trunk_pts(cx,yb,yb-520*q,70),TRK,TRKs,5) if q>.02 else None
+    if q>.5:
+        a=E(t,0.8,0.7); r=int(190*a)
+        L.circ(cx,yb-560,r,(46,125,50,255),(120,200,120,255),4); L.circ(cx-130,yb-480,int(120*a),(40,110,45,255)); L.circ(cx+130,yb-480,int(120*a),(40,110,45,255))
+    if t>2.2:
+        q=P(t,2.2,.5); flame(L,820,760,1.5*sc(q,.2,1.1))
+        if t>2.9: xmark(L,820,760,int(110*sc(P(t,2.9,.4))),w=18)
+    if t>3.4:
+        q=P(t,3.4); pill(L,540,1370,"sem derrubar, sem queimar",42*sc(q),DK,AMBc,AMBc)
+def S1(L,t,t0=4.57):
     t=t-t0
-    tit(L,"Tronco ≠ cilindro",330,56)
-    cx,yb,yt,r0=300,1330,560,95
-    u=E(t,0.2,0.6)
-    # cilindro (excesso)
-    if t>0.9:
-        q=E(t,0.9,0.7)
-        L.rrect((cx-r0,yt+(yb-yt)*(1-q),cx+r0,yb),6,(235,72,62,90),RED,5)
-    L.poly(trunk_pts(cx,yb,yt,r0),TRK,TRKs,5)
-    L.text((cx,yb+55),"tronco real",34,WH,stroke=3)
-    # barras
-    bx=520
-    if t>1.8:
-        q=E(t,1.8,0.8); L.text((bx,640),"volume do cilindro",36,WH,anchor="lm",stroke=3)
-        L.rrect((bx,690,bx+int(470*q)+4,780),16,RED,WH,3)
-        if q>.9: L.text((bx+480-20,735),"100%",44,WH,anchor="rm",stroke=3)
-    if t>3.2:
-        q=E(t,3.2,0.8); L.text((bx,900),"volume real",36,WH,anchor="lm",stroke=3)
-        L.rrect((bx,950,bx+int(235*q)+4,1040),16,GRNc,WH,3)
-        if q>.9: L.text((bx+255,995),"≈ 50%",44,WH,anchor="lm",stroke=3)
-    if t>4.6:
-        q=P(t,4.6); pill(L,640,1180,"cilindro ≈ 2× o real",42*sc(q),(60,40,0,240),AMBc,AMBc)
-    tag(L,"exemplo ilustrativo (f = 0,5)",420)
-# ---- S2: DAP a 1,30 m
-def S2(L,t,t0=11.29):
+    tit(L,"Do inventário à biomassa",330,50)
+    items=[("DAP + altura",0.4),("volume da parcela",1.7),("× densidade da madeira",3.9),("biomassa seca (t/ha)",5.4)]
+    ys=[560,760,960,1160]
+    for k,((txt,a),y) in enumerate(zip(items,ys)):
+        if t>a:
+            q=P(t,a,.5); last=k==3
+            card(L,(120,y-60,960,y+60),DK if last else CARD,AMBc if last else LN)
+            L.text((540,y),txt,int(48*sc(q,.4,1.05)),AMBc if last else WH,stroke=3)
+            if k<3 and t>a+0.7:
+                z=E(t,a+0.7,0.4); arrow(L,540,y+68,540,y+68+64*z,AMBc,7,22)
+def S2(L,t,t0=11.21):
     t=t-t0
-    tit(L,"DAP",330,64,AMBc)
-    cx,yb,yt,r0=540,1360,640,70
-    L.line([(160,yb),(920,yb)],(150,120,80,255),8)
-    L.poly(trunk_pts(cx,yb,yt,r0),TRK,TRKs,5)
-    for k in range(7): a=k*0.9
-    L.circ(cx,yt-40,150,(46,125,50,255),(120,200,120,255),4); L.circ(cx-95,yt+10,100,(40,110,45,255)); L.circ(cx+95,yt+10,100,(40,110,45,255))
-    yd=yb-90
-    q=E(t,1.3,0.6)
-    if q>0:
-        L.line([(cx-r0-90,yd),(cx+r0+90,yd)],AMBc,5)
-        rr=r0*math.sqrt(1-(90/(yb-yt))*0.97)
-        arrow(L,cx-rr,yd,cx+rr,yd,AMBc,7,24); arrow(L,cx+rr,yd,cx-rr,yd,AMBc,7,24)
-        pill(L,cx+310,yd-10,"DAP",44*sc(q),(60,40,0,240),AMBc,AMBc)
-    q=E(t,2.6,0.7)
-    if q>0:
-        xr=cx-250; arrow(L,xr,yb,xr,yb-(yb-yd)*q,WH,6,22)
-    if t>3.3:
-        q=P(t,3.3); pill(L,cx-250,yb-250,"1,30 m",44*sc(q),(14,40,22,240),LN,WH)
-    L.text((540,1440),"diâmetro à altura do peito",36,WH,False,stroke=3)
-# ---- S3: area basal
-def S3(L,t,t0=16.17):
+    tit(L,"Biomassa seca",330,58)
+    q=E(t,0.5,1.8); v=int(200*q)
+    L.text((540,700),f"{v}",int(240*sc(P(t,0.3,.5),.4,1.05)),AMBc,stroke=6)
+    L.text((540,880),"toneladas por hectare",44,WH,stroke=3)
+    L.rrect((120,1000,960,1090),20,(20,50,30,255),LN,3)
+    if q>.02: L.rrect((124,1004,124+int(832*q),1086),16,GRNc)
+    if t>3.8:
+        pill(L,540,1230,"biomassa total seca",40*sc(P(t,3.8)),(14,40,22,240),LN,WH)
+    tag(L,"exemplo ilustrativo",395)
+def S3(L,t,t0=18.33):
     t=t-t0
-    tit(L,"Área basal (g)",330,56)
-    p=P(t,0.4,0.6); R=150*sc(p,.2,1.05)
-    L.circ(540,640,R,(120,84,52,255),TRKs,6)
-    for k,r in enumerate((0.7,0.45,0.2)): L.circ(540,640,R*r,None,(170,125,80,255),3)
-    if t>1.4:
-        q=E(t,1.4,0.5); L.line([(540-R*q,640),(540+R*q,640)],AMBc,7); L.text((540,570),"DAP",34,AMBc,stroke=3)
-    if t>3.6:
-        L.rrect((70,860,1010,1130),24,CARD,LN,3)
-        q=P(t,3.7,0.6); s=sc(q,.4,1.05)
-        L.text((540,950),"g  =  π · DAP²",int(80*s),WH)
-        if t>5.4:
-            L.line([(250,1010),(830,1010)],WH,6)
-            L.text((540,1075),"40.000",int(66*sc(P(t,5.4,.5))),AMBc)
-    if t>6.6:
-        q=P(t,6.6); pill(L,540,1260,"DAP em cm → g em m²",40*sc(q),(14,40,22,240),LN,WH)
-# ---- S4: exemplo DAP 30 cm
+    tit(L,"Biomassa ≠ carbono",330,56)
+    L.text((540,560),"massa seca = 100%",40,WH,stroke=3)
+    x0,x1=120,960; w=x1-x0
+    L.rrect((x0,620,x1,780),20,(20,50,30,255),LN,3)
+    q=E(t,0.5,0.8)
+    L.rrect((x0+4,624,x0+4+int((w-8)*q),776),16,(120,84,52,255))
+    if t>2.0:
+        z=E(t,2.0,0.8); cut=x0+int(w*0.47)
+        L.rrect((x0+4,624,x0+4+int((cut-x0)*z),776),16,(46,125,50,255))
+        L.line([(cut,600),(cut,800)],WH,6) if z>.95 else None
+    if t>3.0:
+        q=P(t,3.0); L.text((x0+200,900),"carbono",int(48*sc(q)),GRNc,stroke=3)
+        L.text((x1-220,900),"o resto",int(48*sc(q)),TRKs,stroke=3)
+    if t>3.8:
+        pill(L,540,1080,"só uma fração é carbono",44*sc(P(t,3.8)),DK,AMBc,AMBc)
 def S4(L,t,t0=23.69):
     t=t-t0
-    tit(L,"Exemplo",330,56)
-    p=P(t,0.2,0.6); L.circ(540,650,160*sc(p,.2,1.05),(120,84,52,255),TRKs,6)
-    if t>0.8:
-        q=E(t,0.8,0.5); L.line([(540-160*q,650),(540+160*q,650)],AMBc,7)
-    pill(L,540,880,"DAP = 30 cm",50*sc(P(t,0.8,.5)),(60,40,0,240),AMBc,AMBc) if t>0.8 else None
-    if t>1.8:
-        q=P(t,1.8,.5); L.text((540,1010),"π · 30² ÷ 40.000",int(60*sc(q)),WH,stroke=3)
-    if t>3.0:
-        v=0.0707*min(1,(t-3.0)/0.7); q=P(t,3.0)
-        pill(L,540,1190,f"g ≈ {v:.4f} m²".replace(".",","),int(66*sc(q)),(60,40,0,240),AMBc,AMBc,padx=60)
-    tag(L,"exemplo ilustrativo",395)
-# ---- S5: volume do cilindro
-def S5(L,t,t0=29.81):
-    t=t-t0
-    tit(L,"Volume do cilindro",330,54)
-    cx=420; yt,yb=560,1160; rx,ry=130,34
-    q=E(t,0.2,0.6)
-    top=yb-(yb-yt)*q
-    L.rrect((cx-rx,top,cx+rx,yb),4,(255,193,7,150),AMBc,5)
-    L.ell(cx,yb,rx,ry,0,(255,193,7,200),AMBc,5); L.ell(cx,top,rx,ry,0,(255,224,130,255),AMBc,5)
-    L.text((cx,yb+5),"g",40,(60,40,0,255))
-    if t>1.4:
-        a=E(t,1.4,0.5); arrow(L,cx-rx-70,yb,cx-rx-70,yb-(yb-yt)*a,WH,6,22); L.text((cx-rx-95,(yb+yt)/2),"20 m",44,WH,anchor="rm",stroke=3)
-    if t>0.7: L.text((cx,yb+110),"g = 0,0707 m²",38,WH,stroke=3)
-    if t>2.4:
-        L.rrect((590,700,1020,1000),22,CARD,LN,3)
-        L.text((805,770),"V = g · h",int(54*sc(P(t,2.4,.5))),WH)
-    if t>3.2:
-        L.text((805,860),"0,0707 × 20",int(46*sc(P(t,3.2,.5))),WH,stroke=3)
-    if t>4.2:
-        v=1.414*min(1,(t-4.2)/0.5); q=P(t,4.2)
-        pill(L,805,950,f"{v:.2f} m³".replace(".",","),int(66*sc(q)),(60,40,0,240),AMBc,AMBc)
-    tag(L,"exemplo ilustrativo",395)
-# ---- S6: tronco afina
-def S6(L,t,t0=36.57):
-    t=t-t0
-    tit(L,"Mas o tronco afina",330,54)
-    cx,yb,yt,r0=540,1330,600,120
-    q=E(t,0.2,0.7)
-    top=yb+(yt-yb)*q
-    L.poly(trunk_pts(cx,yb,top,r0),TRK,TRKs,5) if q>.02 else None
+    tit(L,"Fração de carbono",330,56)
+    L.text((540,470),"padrão do IPCC",42,WH,stroke=3)
+    card(L,(120,560,960,900),CARD,LN)
+    L.text((540,680),"FC =",int(80*sc(P(t,0.3,.5))),WH)
     if t>1.0:
-        for k,(u,tx) in enumerate([(0.12,""),(0.5,""),(0.88,"")]):
-            y=yb+(yt-yb)*u; r=r0*math.sqrt(1-u*0.97); a=E(t,1.0+k*0.3,0.4)
-            if a>0:
-                arrow(L,cx-r,y,cx+r,y,AMBc,6,20); arrow(L,cx+r,y,cx-r,y,AMBc,6,20)
-    if t>2.0:
-        q=P(t,2.0); pill(L,540,1420,"diâmetro diminui com a altura",38*sc(q),(14,40,22,240),LN,WH)
-    if t>2.8:
-        q=P(t,2.8); pill(L,820,820,"≠ cilindro",48*sc(q),(70,20,15,240),RED,WH); xmark(L,820,700,34)
-# ---- S7: fator de forma
-def S7(L,t,t0=40.41):
+        v=0.47*min(1,(t-1.0)/0.9)
+        L.text((540,800),f"{v:.2f}".replace(".",","),int(170*sc(P(t,1.0,.5),.4,1.05)),AMBc,stroke=5)
+    if t>2.3:
+        x0,x1=120,960; L.rrect((x0,1000,x1,1090),20,(20,50,30,255),LN,3)
+        z=E(t,2.3,0.8); L.rrect((x0+4,1004,x0+4+int((x1-x0)*0.47*z),1086),16,GRNc)
+        L.text((540,1160),"47% da massa seca",40,WH,stroke=3) if z>.9 else None
+def S5(L,t,t0=27.77):
     t=t-t0
-    tit(L,"Fator de forma (f)",330,54)
-    L.rrect((70,540,1010,1010),24,CARD,LN,3)
-    q=P(t,0.3,0.6); s=sc(q,.4,1.05)
-    L.text((540,640),"f  =",int(76*s),WH,anchor="mm") if False else None
-    L.text((200,775),"f  =",int(84*s),WH)
-    if t>1.0:
-        L.text((620,700),"volume real",int(58*sc(P(t,1.0,.5))),GRNc)
-        L.line([(380,775),(880,775)],WH,7)
-    if t>1.7:
-        L.text((620,850),"volume do cilindro",int(54*sc(P(t,1.7,.5))),AMBc)
-    if t>3.2:
-        q=P(t,3.2); pill(L,540,1150,"V  =  g · h · f",64*sc(q),(60,40,0,240),AMBc,AMBc,padx=60)
-    if t>4.2:
-        q=P(t,4.2); pill(L,540,1280,"f sempre menor que 1",38*sc(q),(14,40,22,240),LN,WH)
-# ---- S8: Embrapa
-FF=[0.4498,0.4543,0.4896,0.4961,0.5533,0.5772]
-def S8(L,t,t0=45.69):
-    t=t-t0
-    tit(L,"Eucalipto: estudo da Embrapa",330,46)
-    L.text((540,400),"Rondônia · 6 povoamentos · com casca",32,(190,210,195,255),False,stroke=3)
-    x0,x1,y=190,890,860
-    def X(v): return x0+(x1-x0)*(v-0.40)/0.20
-    L.rrect((x0-30,640,x1+30,1100),20,CARD,LN,3)
-    L.line([(x0,y),(x1,y)],WH,6)
-    for v in (0.40,0.45,0.50,0.55,0.60):
-        L.line([(X(v),y-14),(X(v),y+14)],WH,5); L.text((X(v),y+55),f"{v:.2f}".replace(".",","),34,WH,False)
-    for k,v in enumerate(FF):
-        a=2.3+k*0.3; q=P(t,a,.4)
-        if q>0: L.circ(X(v),y-70-(k%2)*50,16*sc(q,.3,1.1),AMBc,WH,3); L.line([(X(v),y-70-(k%2)*50),(X(v),y)],(255,193,7,120),3)
-    if t>5.3:
-        q=E(t,5.3,0.6); L.rrect((X(0.4498),y-12,X(0.4498)+(X(0.5772)-X(0.4498))*q,y+12),8,GRNc)
-    if t>5.5:
-        L.text((X(0.4498),960),"0,45",50*sc(P(t,5.5)),AMBc)
-    if t>6.9:
-        L.text((X(0.5772),960),"0,58",50*sc(P(t,6.9)),AMBc)
-    if t>7.3:
-        q=P(t,7.3); pill(L,540,1230,"f  entre 0,45 e 0,58",42*sc(q),(60,40,0,240),AMBc,AMBc)
-# ---- S9: resultado
-def S9(L,t,t0=53.53):
-    t=t-t0
-    tit(L,"Aplicando f = 0,5",330,54)
-    bx=140
-    L.text((bx,560),"cilindro",38,WH,anchor="lm",stroke=3)
-    q=E(t,0.3,0.7); L.rrect((bx,600,bx+int(780*q)+4,700),16,RED,WH,3)
-    if q>.9: L.text((bx+750,650),"1,41 m³",44,WH,anchor="rm",stroke=3)
-    if t>0.9:
-        L.text((540,820),"× 0,5",int(80*sc(P(t,0.9,.5))),AMBc,stroke=4)
+    tit(L,"Carbono por hectare",330,54)
+    card(L,(100,520,980,1080))
+    L.text((540,610),"biomassa × FC",44,WH,stroke=3) if t>0.2 else None
+    if t>0.8: L.text((540,720),"200 × 0,47",int(100*sc(P(t,0.8,.5),.4,1.05)),WH,stroke=4)
     if t>2.6:
-        L.text((bx,960),"volume real",38,WH,anchor="lm",stroke=3)
-        q=E(t,2.6,0.7); L.rrect((bx,1000,bx+int(390*q)+4,1100),16,GRNc,WH,3)
-        if q>.9: L.text((bx+400,1050),"0,7 m³",44,WH,anchor="lm",stroke=3)
-    if t>5.3:
-        q=P(t,5.3); pill(L,540,1260,"metade do cilindro",50*sc(q),(60,40,0,240),AMBc,AMBc,padx=60)
+        L.line([(240,800),(840,800)],AMBc,6)
+        v=94*min(1,(t-2.9)/0.8) if t>2.9 else 0
+        L.text((540,930),f"{int(round(v))} tC/ha",int(130*sc(P(t,2.9,.5),.4,1.05)),AMBc,stroke=5)
+    if t>4.2: pill(L,540,1220,"toneladas de carbono por hectare",38*sc(P(t,4.2)),(14,40,22,240),LN,WH)
     tag(L,"exemplo ilustrativo",395)
-def S10(L,t,t0=60.33):
-    p=P(t,t0+0.1,0.6); L.text((540,880),"Curta e siga",int(100*sc(p,.3,1.1)),WH,stroke=5); L.text((540,1010),"o perfil",int(100*sc(p,.3,1.1)),AMBc,stroke=5)
+def S6(L,t,t0=33.69):
+    t=t-t0
+    tit(L,"A atmosfera mede CO₂",330,52)
+    q=P(t,0.3,.5)
+    L.circ(540,720,int(110*sc(q,.2,1.05)),(70,75,85,255),WH,5); L.text((540,720),"C",90,WH)
+    for dx in (-250,250):
+        L.circ(540+dx,720,int(90*sc(q,.2,1.05)),(210,60,50,255),WH,5); L.text((540+dx,720),"O",76,WH)
+    if t>1.3:
+        L.text((540,900),"CO₂",int(110*sc(P(t,1.3,.5),.4,1.05)),AMBc,stroke=5)
+    if t>2.1:
+        pill(L,540,1060,"carbono + oxigênio",40*sc(P(t,2.1)),(14,40,22,240),LN,WH)
+        xmark(L,540,520,0) if False else None
+def S7(L,t,t0=36.97):
+    t=t-t0
+    tit(L,"De C para CO₂",330,56)
+    q=P(t,0.4,.5)
+    L.circ(300,640,int(90*sc(q,.2,1.05)),(70,75,85,255),WH,5); L.text((300,640),"C",76,WH)
+    L.text((300,780),"massa 12",42,WH,stroke=3) if t>1.0 else None
+    if t>1.8:
+        q=P(t,1.8,.5); s=sc(q,.2,1.05)
+        L.circ(760,640,int(90*s),(70,75,85,255),WH,5); L.text((760,640),"C",76,WH)
+        for dx in (-150,150): L.circ(760+dx,640,int(60*s),(210,60,50,255),WH,4)
+    if t>2.8: L.text((760,780),"massa 44",42,WH,stroke=3)
+    if t>3.8:
+        card(L,(120,900,960,1150),DK,AMBc)
+        L.text((540,990),"CO₂ / C",int(50*sc(P(t,3.8,.5))),WH,stroke=3)
+        if t>4.6: L.text((540,1080),"44 ÷ 12 ≈ 3,67",int(70*sc(P(t,4.6,.5),.4,1.05)),AMBc,stroke=4)
+def S8(L,t,t0=43.45):
+    t=t-t0
+    tit(L,"Resultado em CO₂",330,56)
+    L.text((540,540),"94 × 3,67",int(100*sc(P(t,0.3,.5),.4,1.05)),WH,stroke=4)
+    L.text((140,700),"carbono",38,WH,anchor="lm",stroke=3) if t>1.2 else None
+    if t>1.2:
+        q=E(t,1.2,0.7); L.rrect((140,740,140+int(240*q)+4,830),16,GRNc,WH,3)
+        if q>.9: L.text((400,785),"94 tC/ha",42,WH,anchor="lm",stroke=3)
+    if t>3.2:
+        L.text((140,920),"CO₂",38,WH,anchor="lm",stroke=3)
+        q=E(t,3.2,1.2); L.rrect((140,960,140+int(800*q)+4,1050),16,AMBc,WH,3)
+    if t>4.6:
+        v=345*min(1,(t-4.6)/0.9); q=P(t,4.6)
+        pill(L,540,1200,f"≈ {int(round(v))} tCO₂/ha",int(64*sc(q)),DK,AMBc,AMBc,padx=60)
+    tag(L,"exemplo ilustrativo",395)
+def S9(L,t,t0=51.05):
+    t=t-t0
+    tit(L,"0,47 é média, não regra",330,48)
+    x0,x1,y=140,940,800
+    L.line([(x0,y),(x1,y)],WH,6)
+    cx=540; L.line([(cx,y-70),(cx,y+70)],AMBc,8); L.text((cx,y-110),"0,47",56,AMBc,stroke=4)
+    if t>1.0:
+        a=E(t,1.0,0.6); arrow(L,cx-30,y+40,cx-30-300*a,y+40,GRNc,8,26); arrow(L,cx+30,y+40,cx+30+300*a,y+40,GRNc,8,26)
+    for k,(txt,x,yy) in enumerate([("espécie",300,1000),("tipo de floresta",740,1000),("parte da árvore",540,1130)]):
+        a=2.0+k*0.9
+        if t>a: pill(L,x,yy,txt,40*sc(P(t,a)),(14,40,22,240),LN,WH)
+    L.text((540,560),"fração real varia",44,WH,stroke=3) if t>0.4 else None
+def S10(L,t,t0=57.37):
+    t=t-t0
+    p=P(t,0.1,0.6); L.text((540,880),"Curta e siga",int(100*sc(p,.3,1.1)),WH,stroke=5); L.text((540,1010),"o perfil",int(100*sc(p,.3,1.1)),AMBc,stroke=5)
     L.text((540,1180),"@sylv_solutions",52,WH,False,stroke=3)
 BND=[0]+[round(a-0.15,2) for a,b in TT[1:]]+[TOTAL]
 FN=[S0,S1,S2,S3,S4,S5,S6,S7,S8,S9,S10]
