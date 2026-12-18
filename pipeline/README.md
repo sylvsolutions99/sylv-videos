@@ -91,3 +91,14 @@ De memória, sem certeza: R1 = sem DAP, herbácea e mudinhas, < 1 m; R2 = < 1,5 
 - Na teoria o ideal é sorteio aleatório; na prática não é muito bom. Usa-se QGIS para DISTRIBUIR os pontos de modo a amostrar bem toda a floresta (meio aleatório, meio não).
 - Em campo, se o ponto cair em lugar muito ruim ou muito íngreme, desloca-se e instala-se em local melhor.
 - NÃO colocar nos vídeos que "na prática não é aleatório" (ele pediu: não é bom falar isso ao público). Também NÃO afirmar que a escolha é puramente aleatória. Falar de forma neutra: pontos distribuídos para representar bem a floresta, definidos em SIG (QGIS) antes de ir a campo.
+
+### Equipamentos de campo por parcela (fonte: Borges, por voz, 18/12/2026; exemplo da empresa dele; segurança/rádio ficam de fora)
+- GPS (a bússola é a do próprio GPS)
+- Fita métrica de costureira (~1,5 m) para medir o DAP/CAP
+- Trena de 50 m (uma ou duas)
+- Fitas/trenas já cortadas nos comprimentos de 10 m e 5 m para marcar a parcela
+- Pregos, plaquinhas (escreve número da parcela e da árvore) e martelo (para pregar a plaqueta na árvore)
+- Ficha de campo e lápis ou caneta
+- Facão (equipe da picada)
+- Kits por parcela: cano de PVC na quantidade certa + piquete de madeira, amarrados juntos
+Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada no inventário por parcela.
