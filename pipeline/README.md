@@ -102,3 +102,4 @@ De memória, sem certeza: R1 = sem DAP, herbácea e mudinhas, < 1 m; R2 = < 1,5 
 - Facão (equipe da picada)
 - Kits por parcela: cano de PVC na quantidade certa + piquete de madeira, amarrados juntos
 Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada no inventário por parcela.
+- Água: uma ou duas garrafas de 5 litros
