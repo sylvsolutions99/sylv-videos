@@ -133,3 +133,8 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 ### Expansão para hectare (fonte: Borges, por voz, 18/12/2026)
 - Simples: regra de três pela área da parcela. Parcela de 10 x 50 m = 500 m² = 0,05 ha. Exemplo dele: 5 m³ na parcela -> 5 / 0,05 = 100 m³/ha. (Na fala ele disse "0,5 ha" por engano; o correto é 0,05 ha.) Para o total da área, extrapola-se pelo hectare. Sem fator de expansão complicado.
 - Exemplos em vídeo: usar 0,05 ha para 10x50 e marcar números como ilustrativos.
+
+### Erro amostral na planilha (fonte: Borges, por voz, 18/12/2026)
+- Tudo vai numa aba específica de erro amostral no Excel. Puxa os volumes por parcela, já DESCONSIDERANDO outliers (escore Z > 3 ou < -3; ele falou "parcelas/árvores", não ficou claro se o filtro é por parcela ou por árvore — não afirmar qual nos vídeos).
+- Em seguida calcula média, variância, desvio padrão, coeficiente de variação, até chegar ao erro amostral.
+- Limite de erro exigido (ex.: 10%) e probabilidade: ele não confirmou; verificar na norma antes de citar.
