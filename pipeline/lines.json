@@ -1,11 +1,1 @@
-["Pra saber quanto carbono tem numa floresta, eu não preciso queimar uma árvore.",
-"Eu meço o D A P e a altura, calculo o volume de cada parcela e multiplico pela densidade da madeira.",
-"O resultado é a biomassa seca, em toneladas por hectare. Digamos duzentas, num exemplo ilustrativo.",
-"Só que biomassa não é carbono. O carbono é uma fração da massa seca.",
-"O I P C C adota, como padrão, zero vírgula quarenta e sete.",
-"Duzentas vezes zero vírgula quarenta e sete: noventa e quatro toneladas de carbono por hectare.",
-"Mas a atmosfera mede C O dois, não carbono.",
-"Então multiplico por quarenta e quatro sobre doze: a razão entre a massa molecular do C O dois e a do carbono.",
-"Noventa e quatro vezes três vírgula sessenta e sete: cerca de trezentas e quarenta e cinco toneladas de C O dois por hectare.",
-"Esse zero vírgula quarenta e sete é uma média: a fração real varia com a espécie e o tipo de floresta.",
-"Curta e siga o perfil."]
+["Pra saber a altura de uma floresta, eu não preciso subir em todas as árvores.", "No inventário, o D A P é medido em todas as árvores da parcela, a um metro e trinta do solo.", "Mas a altura dá trabalho: cada árvore exige uma medição com hipsômetro.", "Então eu meço a altura só de uma amostra. Na simulação, vinte árvores entre trezentas.", "Com esses vinte pares, ajusto uma equação hipsométrica: altura em função do D A P.", "Um modelo comum é o semilogarítmico: logaritmo da altura igual a b zero menos b um sobre o D A P.", "Depois, o D A P de cada árvore sem altura medida entra na equação, e ela devolve a altura estimada.", "Nas duzentas e oitenta árvores estimadas, o erro médio foi de um metro e quarenta, cerca de sete por cento.", "A altura média estimada deu vinte vírgula nove metros, contra vinte vírgula dois da altura real.", "Mas a equação só vale na faixa de D A P medida: fora dela, o erro cresce. Simulação ilustrativa.", "Curta e siga o perfil."]
