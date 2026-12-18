@@ -37,3 +37,14 @@ O público é de engenheiros florestais e estudantes. O texto precisa soar como 
 - Em área de floresta, o censo também é usado quando a área é muito pequena e se quer medir só as árvores maiores (exemplo dado: acima de 40 cm de DAP), aplicando um filtro por tamanho, o que reduz o número de árvores.
 - Localização/identificação das árvores no campo: usa-se GPS para marcar o ponto de cada árvore (confirmado por ele).
 - Ainda não confirmado por ele: plaqueta/numeração, quem exige censo por norma, quais dados são anotados por árvore. Se for usar, pesquise ou marque como "em geral".
+
+### Ficha de campo do inventário (ordem usada pelo Borges na última empresa; fonte: ele, por voz, 18/12/2026)
+Algumas colunas são recomendáveis mas não obrigatórias. Sequência da ficha:
+1. Número da parcela
+2. Número da árvore (do indivíduo, dentro daquela parcela)
+3. Nome da espécie
+4. DAP
+5. Altura total
+6. Altura comercial
+7. Qualidade do fuste, classes: 1 = fuste reto; 2 = fuste meio reto (levemente torto); 3 = fuste muito torto; 4 = fuste quebrado.
+(Ele ainda vai complementar se houver mais colunas; no censo a localização é por GPS e não há "parcela".)
