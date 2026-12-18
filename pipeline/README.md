@@ -107,3 +107,10 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 ### Identificação de espécies em campo (fonte: Borges, por voz, 18/12/2026)
 - Padrão na região (Pará): as empresas têm um identificador botânico (parabotânico/mateiro experiente) na equipe.
 - Em casos raros de não identificar: anota "NI" (não identificada) na ficha, tira foto e coleta o material botânico para fazer a exsicata (amostra prensada e seca, depositada em herbário), para identificar depois e obter o nome.
+
+### Gargalo do pós-campo: ajuste dos dados (fonte: Borges, por voz, 18/12/2026) — bons temas de vídeo
+- O que mais dá trabalho é ajustar/consistir os dados de campo: manual, não dá para automatizar nem padronizar totalmente; precisa olhar em detalhe se os dados fazem sentido.
+- Equipe esqueceu de marcar o ponto da parcela: olha-se o track do GPS; onde o traçado fica bagunçado (indo de um lado para outro, o GPS "procurando") é onde a equipe parou, e daí se estima o ponto.
+- Ajustes iniciais: alturas fora do esperado (estimadas em campo) e nomes de espécie.
+- Nomes: ao buscar o nome numa base/lista, às vezes não bate ou a espécie não ocorre na região; pede-se à equipe que reveja a identificação.
+- Ele diz que é "o padrão", não algo catastrófico: não dramatizar nos vídeos.
