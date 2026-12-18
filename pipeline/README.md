@@ -106,4 +106,4 @@ Nota: no censo, a árvore é identificada por GPS; plaquinha numerada é usada n
 
 ### Identificação de espécies em campo (fonte: Borges, por voz, 18/12/2026)
 - Padrão na região (Pará): as empresas têm um identificador botânico (parabotânico/mateiro experiente) na equipe.
-- Em casos raros de não identificar: anota "NI" (não identificada) na ficha, tira foto e coleta material botânico (a transcrição de voz saiu truncada; termo exato não confirmado) para identificar depois e obter o nome.
+- Em casos raros de não identificar: anota "NI" (não identificada) na ficha, tira foto e coleta o material botânico para fazer a exsicata (amostra prensada e seca, depositada em herbário), para identificar depois e obter o nome.
