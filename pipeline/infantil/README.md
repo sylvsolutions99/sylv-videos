@@ -62,5 +62,12 @@ Exemplo aprovado como base: `infantil/videos/agua-sol-terra.mp4` (cena em `cena_
     O vídeo com o título/legenda primeiro publicado foi "Água, Sol e Terra" (18/12/2026, status sent).
     Se o Buffer falhar (canal desconectado, limite), adicione `caminho|título|descrição` em `infantil/youtube_pending.txt`
     e tente o item mais antigo da fila antes do próximo vídeo.
+    **Limite descoberto em 19/12/2026:** este canal YouTube no Buffer aceita só ~1 post a cada 24 h (erro "The daily
+    posting limit for this channel has been reached"). Se o shareNow der esse erro, NÃO apague nem crie outro post:
+    use `edit_post` no mesmo post com mode customScheduled e dueAt no primeiro horário livre (≥ 24 h depois do último
+    post enviado/agendado do canal, veja `list_posts` com status sent/scheduled) e registre abaixo. Itens já agendados
+    assim não vão para `youtube_pending.txt`.
+    Agendados no Buffer (não reenviar):
+    - cores-do-arco-iris | post 6b2667e84d1fecd24aa701ba | 2026-12-19 12:45 (BRT)
 
 Custo por clipe ≈ 870 créditos ElevenLabs (música 450 + transcrição 385 + fala 32).
