@@ -1,1 +1,11 @@
-["Pra saber a altura de uma floresta, eu não preciso subir em todas as árvores.", "No inventário, o D A P é medido em todas as árvores da parcela, a um metro e trinta do solo.", "Mas a altura dá trabalho: cada árvore exige uma medição com hipsômetro.", "Então eu meço a altura só de uma amostra. Na simulação, vinte árvores entre trezentas.", "Com esses vinte pares, ajusto uma equação hipsométrica: altura em função do D A P.", "Um modelo comum é o semilogarítmico: logaritmo da altura igual a b zero menos b um sobre o D A P.", "Depois, o D A P de cada árvore sem altura medida entra na equação, e ela devolve a altura estimada.", "Nas duzentas e oitenta árvores estimadas, o erro médio foi de um metro e quarenta, cerca de sete por cento.", "A altura média estimada deu vinte vírgula nove metros, contra vinte vírgula dois da altura real.", "Mas a equação só vale na faixa de D A P medida: fora dela, o erro cresce. Simulação ilustrativa.", "Curta e siga o perfil."]
+["Pra saber se a sopa está salgada, eu não preciso tomar a panela inteira.",
+"No inventário é igual: meço algumas parcelas e estimo o volume da floresta toda.",
+"Mas toda estimativa tem erro, e ele tem fórmula: tê vezes o desvio padrão, dividido pela raiz de ene.",
+"Em percentual: tê vezes o coeficiente de variação, dividido pela raiz do número de parcelas.",
+"Na simulação, o volume varia quarenta por cento entre as parcelas.",
+"Com dezesseis parcelas, o erro médio fica perto de vinte por cento.",
+"Dobrei para trinta e duas. O erro não caiu pela metade: ficou perto de catorze por cento.",
+"Para cair pela metade, preciso de quatro vezes mais parcelas: sessenta e quatro, e o erro vai a dez por cento.",
+"É a raiz de ene: cada parcela nova ajuda menos que a anterior.",
+"Por isso o número de parcelas se planeja antes do campo, conforme a variação da floresta. Simulação ilustrativa.",
+"Curta e siga o perfil."]
