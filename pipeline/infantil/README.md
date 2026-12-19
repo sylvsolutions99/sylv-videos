@@ -69,5 +69,6 @@ Exemplo aprovado como base: `infantil/videos/agua-sol-terra.mp4` (cena em `cena_
     assim não vão para `youtube_pending.txt`.
     Agendados no Buffer (não reenviar):
     - cores-do-arco-iris | post 6b2667e84d1fecd24aa701ba | 2026-12-19 12:45 (BRT)
+    - contando-ate-dez | post 6b2675cf87352906be218c7a | 2026-12-20 12:45 (BRT) (criado direto como customScheduled, sem tentar shareNow, pois o limite já era conhecido)
 
 Custo por clipe ≈ 870 créditos ElevenLabs (música 450 + transcrição 385 + fala 32).
