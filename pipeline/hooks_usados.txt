@@ -1,2 +1,3 @@
 # data|slug|tipo de gancho|abertura visual
 2026-12-18|suficiencia-vinho|metáfora (vinho)|garrafa e taça
+2026-12-19|ponto-parcela-track|problema real de escritório (dica de campo)|ficha com P14 sem ponto

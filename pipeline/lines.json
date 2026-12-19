@@ -1,11 +1,1 @@
-["Pra saber se a sopa está salgada, eu não preciso tomar a panela inteira.",
-"No inventário é igual: meço algumas parcelas e estimo o volume da floresta toda.",
-"Mas toda estimativa tem erro, e ele tem fórmula: tê vezes o desvio padrão, dividido pela raiz de ene.",
-"Em percentual: tê vezes o coeficiente de variação, dividido pela raiz do número de parcelas.",
-"Na simulação, o volume varia quarenta por cento entre as parcelas.",
-"Com dezesseis parcelas, o erro médio fica perto de vinte por cento.",
-"Dobrei para trinta e duas. O erro não caiu pela metade: ficou perto de catorze por cento.",
-"Para cair pela metade, preciso de quatro vezes mais parcelas: sessenta e quatro, e o erro vai a dez por cento.",
-"É a raiz de ene: cada parcela nova ajuda menos que a anterior.",
-"Por isso o número de parcelas se planeja antes do campo, conforme a variação da floresta. Simulação ilustrativa.",
-"Curta e siga o perfil."]
+["A equipe esqueceu de marcar o ponto da parcela? Calma, ainda dá pra achar.", "Não precisa voltar lá. O GPS guarda o track, o rastro de tudo que a equipe andou.", "Abra esse rastro no mapa. Uma linha que sai da estrada e entra na mata.", "Agora dá um zoom. Em um trecho, a linha vira um emaranhado de riscos.", "É onde a equipe parou. Parado, o GPS fica procurando sinal, e a posição pula pra todo lado.", "Esse emaranhado é a nuvem de posições do lugar onde a parcela foi instalada.", "O centro dessa nuvem é a melhor estimativa do ponto esquecido.", "Na simulação, quanto mais posições na nuvem, mais o centro se aproxima do ponto real.", "Mas é estimativa, não é medida. O GPS nunca para exatamente no mesmo lugar.", "Por isso, o certo é marcar o ponto em campo. O track é o plano B.", "Curta e siga o perfil."]
