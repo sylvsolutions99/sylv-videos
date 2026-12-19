@@ -1,0 +1,2 @@
+# data|slug|tipo de gancho|abertura visual
+2026-12-18|suficiencia-vinho|metáfora (vinho)|garrafa e taça
