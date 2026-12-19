@@ -173,3 +173,12 @@ Ele achou os vídeos REPETITIVOS (mesma entrada, mesmo gancho, mesmo tipo de con
 Instagram (views | curtidas | salvos | compartilh.): hipsométrica altura x DAP 2979|201|60|12; inventário parte 1 (níveis de inclusão/DAP) 2712|178|59|32; Flona/mineração 1681|84|20|13; subparcelas parte 2 1522|72|20|14; fator de forma 1421|62|9|5; área basal 1399|65|22|7; carbono 1321|75|27|6; planilha 1133|47|20|8; valoração 514|24|11|5; fotossíntese 473|24|4|1; suficiência (vinho) 351|28|4|1; censo florestal 363|15|1|1 (os dois últimos são os mais recentes, tiveram pouco tempo).
 YouTube (7 vídeos): 11 a 80 views; melhor: fotossíntese (80 views, 4 likes); retenção maior em parte 1 (60%) e Flona (60%).
 Hipóteses (NÃO são fatos): (1) temas práticos de medição e de norma do inventário (altura/DAP, níveis de inclusão) geram mais salvamentos e compartilhamentos que temas gerais (fotossíntese, valoração); (2) a série em partes e o tema normativo (parte 1) puxou compartilhamentos; (3) vídeos recentes ainda não acumularam views, então não concluir sobre censo e suficiência; (4) o Instagram rende 30x mais views que o YouTube nesta conta. Usar como orientação leve: priorizar medição prática e "como se faz de verdade", e varie o resto.
+
+## MODELO VISUAL 1 (Borges, 19/12/2026): reel @geoglobe_tales "Dingo Fence" (346 mil curtidas)
+Técnicas observadas (usar a ideia, NUNCA copiar imagens de satélite/mapas de terceiros; desenhar em código):
+- Abertura em visão ampla (continente) e zoom contínuo e suave até o ponto de interesse (zoom "infinito" em 3 níveis: região -> área -> detalhe).
+- Lupa (círculo com aro e mão) passando sobre o mapa e revelando o detalhe ampliado dentro dela; depois a lupa some e a imagem inteira vira o detalhe.
+- Seta branca desenhada à mão + rótulo manuscrito ("Fence") apontando o objeto; ícone ilustrativo pequeno (cobra) como "contexto".
+- Legenda palavra a palavra (1-3 palavras), centralizada, grande, trocando rápido (ritmo de fala).
+- Um único fluxo de câmera, sem cortes: a virada é o zoom, não o corte.
+- Para o Sylv: aplicar lupa sobre parcela/mapa esquemático, zoom em níveis (área -> talhão -> parcela -> árvore), seta + rótulo manuscrito, legenda curta palavra a palavra.
