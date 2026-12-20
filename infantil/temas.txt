@@ -4,3 +4,4 @@ contando-ate-dez | Contando até Dez (números de 1 a 10 e os dez dedinhos) | 20
 as-vogais | As Vogais (A, E, I, O, U e uma palavra para cada vogal) | 2026-12-19
 lavar-as-maos | Lavar as Mãos (quando e como lavar: água, sabão, palma, costas, dedos, 20 segundos, enxaguar, secar) | 2026-12-20
 cinco-sentidos | Os Cinco Sentidos (visão/olho, audição/orelha, olfato/nariz, paladar/língua, tato/pele) | 2026-12-20
+sons-dos-bichos | Os Sons dos Bichos (vaca muuu, cachorro au au, gato miau, pato quá quá, galo cocoricó) | 2026-12-20
