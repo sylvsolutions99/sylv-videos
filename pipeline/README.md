@@ -182,3 +182,12 @@ Técnicas observadas (usar a ideia, NUNCA copiar imagens de satélite/mapas de t
 - Legenda palavra a palavra (1-3 palavras), centralizada, grande, trocando rápido (ritmo de fala).
 - Um único fluxo de câmera, sem cortes: a virada é o zoom, não o corte.
 - Para o Sylv: aplicar lupa sobre parcela/mapa esquemático, zoom em níveis (área -> talhão -> parcela -> árvore), seta + rótulo manuscrito, legenda curta palavra a palavra.
+
+## PRÓXIMO VÍDEO PLANEJADO (Borges, 20/12/2026): "Onde fica o track do GPS e como extrair"
+Origem: comentário do @sergi0_jr ("Onde fica o arquivo track?") no vídeo ponto-parcela-track. O Borges quer o vídeo.
+- Equipamento da equipe: Garmin "mais padrão" (modelo exato AINDA NÃO confirmado; perguntar ao Borges, 1 pergunta).
+- Ele extrai pelo GPS TrackMaker (software brasileiro; baixa tracks/waypoints de Garmin por USB e salva em vários formatos, inclusive GPX).
+- Fatos verificados (manuais Garmin): o aparelho grava o track atual; é preciso SALVAR o track (Track Manager > Current Track > Save Track) senão ele pode ser sobrescrito/limpo; há arquivamento automático (Auto Archive); tracks salvos ficam em GPX/Archive conforme o modelo; ao conectar por USB dá para copiar os arquivos; GPX é padrão de intercâmbio aberto no QGIS e Google Earth.
+- NÃO afirmar pasta exata sem confirmar o modelo (varia: Garmin\GPX, Garmin\GPX\Archive, NewFiles...).
+- Estrutura sugerida: gancho de pergunta/erro de campo ("perdeu o track da equipe?"), aparelho esquemático desenhado em código, zoom na tela do Garmin, passos 1-2-3 (salvar, conectar, extrair no TrackMaker), abrir no mapa. Usar efeito lupa/zoom do modelo visual 1. Não usar logos nem telas reais de terceiros (desenhar esquemático).
+- Postar só após o aval do Borges (ele quer validar os vídeos novos por enquanto).
