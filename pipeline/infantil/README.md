@@ -73,6 +73,7 @@ Exemplo aprovado como base: `infantil/videos/agua-sol-terra.mp4` (cena em `cena_
     - as-vogais | post 6b268449f5ecdd771cc65ffe | 2026-12-21 12:45 (BRT) (customScheduled direto)
     - lavar-as-maos | post 6b27b94f544619e160025a4e | 2026-12-22 12:45 (BRT) (customScheduled direto)
     - cinco-sentidos | post 6b27c72b425e7504c4a31a98 | 2026-12-23 12:45 (BRT) (customScheduled direto)
+    - sons-dos-bichos | post 6b27d5e6ba690c34a1499d73 | 2026-12-24 12:45 (BRT) (customScheduled direto)
 
 Dica (19/12, As Vogais): no prompt da música escreva as letras sozinhas com acento (Á, É, Í, Ó, Ú) — sem isso o modelo
 cantou "I de elefante"; a cena `cena_as-vogais.py` tira o acento na legenda. A 2ª tomada teve 10 s de introdução a
@@ -84,5 +85,16 @@ saiu 484 créditos (88 s de áudio). O download do words.json deu 403; as palavr
 Dica (20/12, Cinco Sentidos): mesmo pedindo "very short intro", a música veio com 20,5 s de introdução (cortada com
 `ffmpeg -ss 18.0` + fade-in). O words.json baixou normalmente (200). Cuidado com `W_()`: palavras repetidas em
 estrofes diferentes (vejo, escuto, provo) precisam do índice n certo.
+
+Dica (20/12, Sons dos Bichos): a música PULOU a 2ª metade da estrofe 1 (cachorro) e pôs 20 s instrumentais no lugar
+(a transcrição tinha um buraco de 3,9 a 24,5 s; transcrevi só o trecho para confirmar que era instrumental, +113 créditos).
+Corrigido sem gerar de novo: corte de 48 batidas (librosa beat_track) com acrossfade 0,3 s e o cachorro entrou na animação
+do intervalo. A transcrição ouviu "Muá, muá" onde se canta "Muuu, au au" (mesmo som); a legenda usa a letra. Se precisar
+de URL pública para um trecho, o branch `tmp-audio-check` foi criado para isso (o proxy não deixa apagar branch; pode
+ser apagado à mão).
+
+Avisos ao Borges (registre aqui para não repetir; problemas que continuam iguais só se avisa na rodada das 8h10):
+- 2026-12-20 10h10: créditos ElevenLabs ~10,2 mil (dá ~11 clipes, acaba ~24/12; renovação só em 04/01/2027) e fila do
+  Buffer com 1 post/dia enquanto se produz 3/dia (agendado até 24/12).
 
 Custo por clipe ≈ 870 créditos ElevenLabs (música 450 + transcrição 385 + fala 32).
