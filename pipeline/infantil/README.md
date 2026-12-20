@@ -71,9 +71,13 @@ Exemplo aprovado como base: `infantil/videos/agua-sol-terra.mp4` (cena em `cena_
     - cores-do-arco-iris | post 6b2667e84d1fecd24aa701ba | 2026-12-19 12:45 (BRT)
     - contando-ate-dez | post 6b2675cf87352906be218c7a | 2026-12-20 12:45 (BRT) (criado direto como customScheduled, sem tentar shareNow, pois o limite já era conhecido)
     - as-vogais | post 6b268449f5ecdd771cc65ffe | 2026-12-21 12:45 (BRT) (customScheduled direto)
+    - lavar-as-maos | post 6b27b94f544619e160025a4e | 2026-12-22 12:45 (BRT) (customScheduled direto)
 
 Dica (19/12, As Vogais): no prompt da música escreva as letras sozinhas com acento (Á, É, Í, Ó, Ú) — sem isso o modelo
 cantou "I de elefante"; a cena `cena_as-vogais.py` tira o acento na legenda. A 2ª tomada teve 10 s de introdução a
 mais, cortados com `ffmpeg -ss 10` + fade-in (palavras deslocadas -10 s).
+
+Dica (20/12, Lavar as Mãos): a música veio com 22 s de introdução; cortada com `ffmpeg -ss 19.5` + fade-in. A transcrição
+saiu 484 créditos (88 s de áudio). O download do words.json deu 403; as palavras vêm também em `transcripts[].words`.
 
 Custo por clipe ≈ 870 créditos ElevenLabs (música 450 + transcrição 385 + fala 32).
