@@ -2,3 +2,4 @@
 2026-12-18|suficiencia-vinho|metáfora (vinho)|garrafa e taça
 2026-12-19|ponto-parcela-track|problema real de escritório (dica de campo)|ficha com P14 sem ponto
 2026-12-20|dap-casos-especiais|desafio/adivinhação (onde passa a fita?)|3 cartões com árvores em vista lateral (inclinada, sapopema, engrossamento)
+2026-12-20|track-gps-garmin-trackmaker|resposta a comentário de seguidor (tutorial)|Onde fica o track no GPS?

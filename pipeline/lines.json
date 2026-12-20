@@ -1,11 +1,1 @@
-["Três árvores e uma fita. Onde você mede o DAP? Chuta.",
-"A regra geral: o DAP é medido a um metro e trinta do solo, com a fita em volta do tronco.",
-"Ali, a influência das raízes na forma do tronco já é bem menor.",
-"Caso um, árvore inclinada. A fita acompanha o tronco, e o um e trinta é contado ao longo dele.",
-"Caso dois, sapopema que passa de um metro e trinta. Meça acima da raiz, quando for possível.",
-"Caso três, um engrossamento ou doença bem na altura do DAP. Não registre o valor inflado.",
-"Na prática, meça um pouco abaixo, onde o tronco volta ao normal, e use esse valor, ou desconte cerca de um centímetro.",
-"Veja o peso disso: um DAP inflado em dez por cento, infla a área basal em vinte e um por cento.",
-"É bom senso de campo, não regra rígida. Siga a norma e o protocolo do seu inventário.",
-"E se medir fora de um metro e trinta, anote isso na ficha de campo.",
-"Curta e siga o perfil."]
+["Onde fica o track no GPS? E como extrair no TrackMaker, passo a passo.", "No aparelho, abra o Gestor de trajeto. O track atual fica em Trajecto Actual, e os antigos em Trajectos arquivados. Não precisa salvar: o GPS grava sozinho.", "Agora o cabo. Levante a tampa de borracha: a porta é mini USB. Use um cabo USB A para mini USB, e ligue na USB do computador.", "No TrackMaker, vá em Ferramentas, Opções, e confira as coordenadas e o datum. Tem que ser igual ao do GPS, geralmente WGS84.", "Depois, clique em GPS, Interface, Garmin, e em identificar.", "Marque rotas, trilhas e waypoints, e receba os dados.", "O track aparece como uma linha no mapa, junto com os pontos marcados.", "Salve em GTM. Para o Google Earth, exporte em KML. Para planilha, em TXT.", "Outro jeito: o aparelho aparece como um pendrive. Abra a pasta Garmin, depois GPX, e copie o arquivo. Se não reconhecer, instale o driver da Garmin.", "Curta e siga o perfil."]
