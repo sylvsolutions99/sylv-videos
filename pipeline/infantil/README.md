@@ -75,7 +75,7 @@ Exemplo aprovado como base: `infantil/videos/agua-sol-terra.mp4` (cena em `cena_
     - cinco-sentidos | post 6b27c72b425e7504c4a31a98 | 2026-12-23 13:45 (BRT) (remarcado em 21/12)
     - sons-dos-bichos | post 6b27d5e6ba690c34a1499d73 | 2026-12-24 14:15 (BRT) (remarcado em 21/12)
     - contando-ate-dez | post 6b2675cf87352906be218c7a | 2026-12-25 14:45 (BRT) (FALHOU em 20/12 com "daily posting limit"; remarcado em 21/12)
-    - as-formas | (ver abaixo) | 2026-12-26 15:15 (BRT)
+    - as-formas | post 6b290a86ef20f70279a8722b | 2026-12-26 15:15 (BRT) (customScheduled direto)
     **Regra (21/12):** o limite é de 24 h corridas contadas do envio anterior (que sai ~30 s depois do horário). Por isso
     o contando-ate-dez (20/12 12:45, exatamente 24 h depois do cores) falhou. Agende sempre o próximo post 24 h **+ 30 min**
     depois do último agendado do canal, e confira em `list_posts` se algum ficou com status error (remarque-o com edit_post).
