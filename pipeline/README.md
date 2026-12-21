@@ -1,4 +1,6 @@
 # Pipeline de Reels Sylv (autônomo)
+> Contexto completo e regras atuais: ver pipeline/CONTEXTO_BORGES.md (ler primeiro).
+
 Setup em sessão nova:
   mkdir -p /home/claude/sa /mnt/user-data/uploads
   cp pipeline/{fs_lib,fs,r2,fl2,flbase,sfx2}.py pipeline/geo.pkl /home/claude/
