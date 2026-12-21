@@ -71,9 +71,14 @@ Exemplo aprovado como base: `infantil/videos/agua-sol-terra.mp4` (cena em `cena_
     - cores-do-arco-iris | post 6b2667e84d1fecd24aa701ba | 2026-12-19 12:45 (BRT)
     - contando-ate-dez | post 6b2675cf87352906be218c7a | 2026-12-20 12:45 (BRT) (criado direto como customScheduled, sem tentar shareNow, pois o limite já era conhecido)
     - as-vogais | post 6b268449f5ecdd771cc65ffe | 2026-12-21 12:45 (BRT) (customScheduled direto)
-    - lavar-as-maos | post 6b27b94f544619e160025a4e | 2026-12-22 12:45 (BRT) (customScheduled direto)
-    - cinco-sentidos | post 6b27c72b425e7504c4a31a98 | 2026-12-23 12:45 (BRT) (customScheduled direto)
-    - sons-dos-bichos | post 6b27d5e6ba690c34a1499d73 | 2026-12-24 12:45 (BRT) (customScheduled direto)
+    - lavar-as-maos | post 6b27b94f544619e160025a4e | 2026-12-22 13:15 (BRT) (remarcado em 21/12)
+    - cinco-sentidos | post 6b27c72b425e7504c4a31a98 | 2026-12-23 13:45 (BRT) (remarcado em 21/12)
+    - sons-dos-bichos | post 6b27d5e6ba690c34a1499d73 | 2026-12-24 14:15 (BRT) (remarcado em 21/12)
+    - contando-ate-dez | post 6b2675cf87352906be218c7a | 2026-12-25 14:45 (BRT) (FALHOU em 20/12 com "daily posting limit"; remarcado em 21/12)
+    - as-formas | (ver abaixo) | 2026-12-26 15:15 (BRT)
+    **Regra (21/12):** o limite é de 24 h corridas contadas do envio anterior (que sai ~30 s depois do horário). Por isso
+    o contando-ate-dez (20/12 12:45, exatamente 24 h depois do cores) falhou. Agende sempre o próximo post 24 h **+ 30 min**
+    depois do último agendado do canal, e confira em `list_posts` se algum ficou com status error (remarque-o com edit_post).
 
 Dica (19/12, As Vogais): no prompt da música escreva as letras sozinhas com acento (Á, É, Í, Ó, Ú) — sem isso o modelo
 cantou "I de elefante"; a cena `cena_as-vogais.py` tira o acento na legenda. A 2ª tomada teve 10 s de introdução a
@@ -94,7 +99,13 @@ de URL pública para um trecho, o branch `tmp-audio-check` foi criado para isso 
 ser apagado à mão).
 
 Avisos ao Borges (registre aqui para não repetir; problemas que continuam iguais só se avisa na rodada das 8h10):
+- 2026-12-21 8h10: créditos ElevenLabs ~6,1 mil após As Formas (~6 clipes, acabam ~22–23/12; renovação 04/01/2027);
+  fila do Buffer 1/dia (agendado até 26/12); contando-ate-dez falhou em 20/12 pelo limite e foi remarcado para 25/12.
 - 2026-12-20 10h10: créditos ElevenLabs ~10,2 mil (dá ~11 clipes, acaba ~24/12; renovação só em 04/01/2027) e fila do
   Buffer com 1 post/dia enquanto se produz 3/dia (agendado até 24/12).
+
+Dica (21/12, As Formas): forró infantil (sanfona, triângulo, zabumba) saiu com letra perfeita, mas 26 s de introdução
+(cortada com `ffmpeg -ss 23.5` + fade-in); música total 94 s -> transcrição 517 créditos. A Bia ocupa y≈440–760 entre
+x≈300–880: ponha os elementos de ensino em y 150–430 (ou nas laterais x<300 / x>880) e desenhe a Bia ANTES deles.
 
 Custo por clipe ≈ 870 créditos ElevenLabs (música 450 + transcrição 385 + fala 32).
