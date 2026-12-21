@@ -1,1 +1,11 @@
-["Onde fica o track no GPS? E como extrair no TrackMaker, passo a passo.", "No aparelho, abra o Gestor de trajeto. O track atual fica em Trajecto Actual, e os antigos em Trajectos arquivados. Não precisa salvar: o GPS grava sozinho.", "Agora o cabo. Levante a tampa de borracha: a porta é mini USB. Use um cabo USB A para mini USB, e ligue na USB do computador.", "No TrackMaker, vá em Ferramentas, Opções, e confira as coordenadas e o datum. Tem que ser igual ao do GPS, geralmente WGS84.", "Depois, clique em GPS, Interface, Garmin, e em identificar.", "Marque rotas, trilhas e waypoints, e receba os dados.", "O track aparece como uma linha no mapa, junto com os pontos marcados.", "Salve em GTM. Para o Google Earth, exporte em KML. Para planilha, em TXT.", "Outro jeito: o aparelho aparece como um pendrive. Abra a pasta Garmin, depois GPX, e copie o arquivo. Se não reconhecer, instale o driver da Garmin.", "Curta e siga o perfil."]
+["Cem metros cúbicos por hectare. E esse número saiu de uma parcela que tem só cinco metros cúbicos. Como?",
+"A parcela mede dez por cinquenta metros. Isso dá quinhentos metros quadrados.",
+"Um hectare tem dez mil metros quadrados. Então, a parcela cobre quinhentos dividido por dez mil: zero vírgula zero cinco hectare.",
+"Dá para encaixar vinte parcelas dessas em um hectare. Vinte vezes cinco: cem.",
+"Em regra de três: cinco metros cúbicos para zero vírgula zero cinco hectare. Para um hectare, divide cinco por zero vírgula zero cinco. Dá cem.",
+"O erro comum está no zero. Dividir por zero vírgula cinco dá só dez metros cúbicos por hectare: dez vezes menos.",
+"E uma parcela não basta. Cada parcela vira um valor por hectare, e o inventário usa a média delas.",
+"Neste exemplo ilustrativo, oito parcelas deram média de noventa e cinco metros cúbicos por hectare.",
+"Para a área total, multiplique a média pelos hectares. Noventa e cinco vezes quarenta hectares: três mil e oitocentos metros cúbicos.",
+"Guarde isto: em parcela de dez por cinquenta, o volume por hectare é sempre o da parcela vezes vinte.",
+"Curta e siga o perfil."]
