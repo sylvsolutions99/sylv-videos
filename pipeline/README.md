@@ -191,3 +191,11 @@ Origem: comentário do @sergi0_jr ("Onde fica o arquivo track?") no vídeo ponto
 - NÃO afirmar pasta exata sem confirmar o modelo (varia: Garmin\GPX, Garmin\GPX\Archive, NewFiles...).
 - Estrutura sugerida: gancho de pergunta/erro de campo ("perdeu o track da equipe?"), aparelho esquemático desenhado em código, zoom na tela do Garmin, passos 1-2-3 (salvar, conectar, extrair no TrackMaker), abrir no mapa. Usar efeito lupa/zoom do modelo visual 1. Não usar logos nem telas reais de terceiros (desenhar esquemático).
 - Postar só após o aval do Borges (ele quer validar os vídeos novos por enquanto).
+
+## MUDANÇA DE PROCESSO (Borges, 21/12/2026)
+- A partir de agora os vídeos são gerados pelo Claude Code (não mais pelas rotinas das 7h/12h/19h, que foram pausadas).
+- NENHUM vídeo é publicado sem o aval do Borges: gerar, enviar o arquivo para ele, ele faz considerações, só então publicar (Instagram via Windsor; YouTube via Windsor, 1 upload/dia, excedente em pipeline/youtube_pending.txt).
+- Comentários/respostas em redes também só com aprovação prévia do texto.
+- Antes de começar: ler este README inteiro (regras de segurança, estilo, o que NÃO dizer, hooks_usados.txt, modelos visuais).
+- Voz: ElevenLabs (Brian V4EwucLeOdud0GK978gm, eleven_v4). Cena/transição/SFX: ver pipeline/sa_track2.py e sfx_track.py como exemplo atual.
+- Em espera: reels/ponto-parcela-track.mp4 no YouTube (Borges quer validar); vídeo Mosaico de Carajás (aguardando delimitações; enviar para aprovação antes de postar).
