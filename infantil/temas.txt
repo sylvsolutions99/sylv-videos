@@ -6,3 +6,4 @@ lavar-as-maos | Lavar as Mãos (quando e como lavar: água, sabão, palma, costa
 cinco-sentidos | Os Cinco Sentidos (visão/olho, audição/orelha, olfato/nariz, paladar/língua, tato/pele) | 2026-12-20
 sons-dos-bichos | Os Sons dos Bichos (vaca muuu, cachorro au au, gato miau, pato quá quá, galo cocoricó) | 2026-12-20
 as-formas | As Formas (círculo, quadrado, triângulo e retângulo; lados, bola, sol, dado, telhado, porta) | 2026-12-21
+dias-da-semana | Os Dias da Semana (domingo, segunda, terça, quarta, quinta, sexta, sábado; 7 dias; a semana recomeça) | 2026-12-21

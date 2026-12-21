@@ -76,6 +76,7 @@ Exemplo aprovado como base: `infantil/videos/agua-sol-terra.mp4` (cena em `cena_
     - sons-dos-bichos | post 6b27d5e6ba690c34a1499d73 | 2026-12-24 14:15 (BRT) (remarcado em 21/12)
     - contando-ate-dez | post 6b2675cf87352906be218c7a | 2026-12-25 14:45 (BRT) (FALHOU em 20/12 com "daily posting limit"; remarcado em 21/12)
     - as-formas | post 6b290a86ef20f70279a8722b | 2026-12-26 15:15 (BRT) (customScheduled direto)
+    - dias-da-semana | post PENDENTE | 2026-12-27 15:45 (BRT) (customScheduled direto)
     **Regra (21/12):** o limite é de 24 h corridas contadas do envio anterior (que sai ~30 s depois do horário). Por isso
     o contando-ate-dez (20/12 12:45, exatamente 24 h depois do cores) falhou. Agende sempre o próximo post 24 h **+ 30 min**
     depois do último agendado do canal, e confira em `list_posts` se algum ficou com status error (remarque-o com edit_post).
@@ -107,5 +108,9 @@ Avisos ao Borges (registre aqui para não repetir; problemas que continuam iguai
 Dica (21/12, As Formas): forró infantil (sanfona, triângulo, zabumba) saiu com letra perfeita, mas 26 s de introdução
 (cortada com `ffmpeg -ss 23.5` + fade-in); música total 94 s -> transcrição 517 créditos. A Bia ocupa y≈440–760 entre
 x≈300–880: ponha os elementos de ensino em y 150–430 (ou nas laterais x<300 / x>880) e desenhe a Bia ANTES deles.
+
+Dica (21/12, Dias da Semana): marchinha (metais, caixa, tuba) saiu com letra certa e só 8 s de introdução (cortada com
+`ffmpeg -ss 6`), mas com 8 s instrumentais entre a estrofe 1 e o refrão (animados com cartões "?" e notas). A transcrição
+ouviu "tocar" onde se canta "contar"; legenda usa a letra. Refrão com 7 dias quebrado em 2 linhas de legenda (`_split`).
 
 Custo por clipe ≈ 870 créditos ElevenLabs (música 450 + transcrição 385 + fala 32).
