@@ -3,7 +3,7 @@
 Leia este arquivo e depois pipeline/README.md inteiro. Aqui está tudo o que foi combinado com o Borges no chat e que não estava em um só lugar.
 
 ## 1. Quem é e o que quer
-- Borges, engenheiro florestal brasileiro. Perfil: Instagram @sylv_solutions ("Sylv | Inventário Florestal", conta Windsor 17841475532917713). YouTube conta Windsor 161843.
+- Borges, engenheiro florestal brasileiro. Perfil: Instagram @sylv_florestal ("Sylv | Inventário Florestal", conta Windsor 17841475532917713). YouTube conta Windsor 161843.
 - Objetivo: canal de conteúdo técnico (inventário florestal e, em parte, outras áreas ambientais) sem ele precisar participar do processo, MAS com aval dele antes de publicar (regra nova, ver seção 2).
 - Estilo que ele pede, sempre:
   - Objetivo e curto, sem elogios.

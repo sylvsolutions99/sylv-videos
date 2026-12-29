@@ -271,7 +271,7 @@ def sceneH(im,t):
     comp(im,l,a)
     if t>=67.2:
         l,d=newlayer(); p=bounce(t,67.2,0.5); y=1400-int((1-min(1,p))*60)
-        rr(d,(110,y-70,970,y+70),70,GREEN+(255,),(255,255,255,255),4); T(d,(540,y-10),"Curta e siga o perfil",F(52),WHITE+(255,)); T(d,(540,y+36),"@sylv_solutions",F(30,False),(235,250,235,255)); comp(im,l,min(1,p))
+        rr(d,(110,y-70,970,y+70),70,GREEN+(255,),(255,255,255,255),4); T(d,(540,y-10),"Curta e siga o perfil",F(52),WHITE+(255,)); T(d,(540,y+36),"@sylv_florestal",F(30,False),(235,250,235,255)); comp(im,l,min(1,p))
 def frame_full(t):
     B.MAPA[0]=1-ease((t-11.3)/0.4) if t<30 else (ease((t-64.3)/0.5) if t>64 else 0)
     if t>=64.3: B.MAPA[0]=ease((t-64.3)/0.5)*0.0

@@ -224,7 +224,7 @@ def S8(L,t):
     if t>6.0: L.text((540,1080),"(o QGIS abre esse arquivo)",32,SOFT,stroke=3)
 def S9(L,t):
     p=P(t,0.1,0.6); L.text((540,880),"Curta e siga",int(100*sc(p,.3,1.1)),WH,stroke=5); L.text((540,1010),"o perfil",int(100*sc(p,.3,1.1)),AMBc,stroke=5)
-    L.text((540,1180),"@sylv_solutions",52,WH,False,stroke=3)
+    L.text((540,1180),"@sylv_florestal",52,WH,False,stroke=3)
 FN=[S0,S1,S2,S3,S4,S5,S6,S7,S8,S9]
 
 def wrap_(f,i):

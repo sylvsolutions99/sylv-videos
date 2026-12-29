@@ -227,7 +227,7 @@ def S9(L,t):
         q=P(t,3.0,.5); pill(L,540,1170,"sempre confira a unidade",int(46*sc(q,.4,1.05)),(10,34,20,235),LIME,WH,padx=44)
 def S10(L,t):
     p=P(t,0.1,0.6); L.text((540,880),"Curta e siga",int(100*sc(p,.3,1.1)),WH,stroke=5); L.text((540,1010),"o perfil",int(100*sc(p,.3,1.1)),LIME,stroke=5)
-    L.text((540,1180),"@sylv_solutions",52,WH,False,stroke=3)
+    L.text((540,1180),"@sylv_florestal",52,WH,False,stroke=3)
 
 FN=[S0,S1,S2,S3,S4,S5,S6,S7,S8,S9,S10]
 def wrap_(f,i):

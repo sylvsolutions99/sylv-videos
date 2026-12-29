@@ -190,7 +190,7 @@ def S9(L,t,t0=0.0):
     if t>5.6: pill(L,540,1340,"meça todas",46*sc(P(t,5.6)),DK,AMBc,AMBc)
 def S10(L,t,t0=0.0):
     p=P(t,0.1,0.6); L.text((540,880),"Curta e siga",int(100*sc(p,.3,1.1)),WH,stroke=5); L.text((540,1010),"o perfil",int(100*sc(p,.3,1.1)),AMBc,stroke=5)
-    L.text((540,1180),"@sylv_solutions",52,WH,False,stroke=3)
+    L.text((540,1180),"@sylv_florestal",52,WH,False,stroke=3)
 
 BND=[0]+[round(a-0.15,2) for a,b in TT[1:]]+[TOTAL]
 FN=[S0,S1,S2,S3,S4,S5,S6,S7,S8,S9,S10]
